@@ -12,7 +12,7 @@ $client = New-Object System.Net.Http.HttpClient
 $client.Timeout = [TimeSpan]::FromSeconds(40)
 [void]$client.DefaultRequestHeaders.TryAddWithoutValidation('User-Agent', 'Mozilla/5.0 (compatible; lounaslista/1.0)')
 
-$zone = [TimeZoneInfo]::FindSystemTimeZoneById('FLE Standard Time')
+$zone = [TimeZoneInfo]::FindSystemTimeZoneById($(if ($IsLinux) { 'Europe/Helsinki' } else { 'FLE Standard Time' }))
 $today = [TimeZoneInfo]::ConvertTimeFromUtc([DateTime]::UtcNow, $zone).Date
 $dietPattern = '(?:VEGAN|VEG|VL|Mu|V|K|L|M|G\*?)'
 
