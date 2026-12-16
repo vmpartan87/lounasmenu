@@ -1,0 +1,38 @@
+[
+  {
+    "id": "dylan-bole",
+    "nimi": "Dylan Böle",
+    "sivu": "https://www.dylan.fi/bole",
+    "tyyppi": "lounastaja",
+    "lahde": "https://lounastaja.app/api/v1/widget/3aba0b64-0d43-41ea-b665-1d2d6c0f2d5e/VagmsEVAQAxeQVda3Rgz",
+    "hintaHaku": "Lounas (\\d+,\\d\\d) ?€",
+    "aikaHaku": "Lounas klo (\\d+[.:]\\d\\d ?- ?\\d+[.:]\\d\\d)"
+  },
+  {
+    "id": "akhanda",
+    "nimi": "Akhanda Food and Bar",
+    "sivu": "https://www.akhandafoodandbar.fi/",
+    "tyyppi": "akhanda",
+    "lahde": "https://www.akhandafoodandbar.fi/",
+    "hintaHaku": "LUNCH BUFFET ?. ?(\\d+,\\d\\d) ?€",
+    "aikaHaku": "KLO \\((\\d+[.:]\\d\\d ?- ?\\d+[.:]\\d\\d)\\)"
+  },
+  {
+    "id": "schnitzel",
+    "nimi": "The Schnitzel",
+    "sivu": "https://www.schnitzel.fi/lounas",
+    "tyyppi": "lounastaja",
+    "lahde": "https://lounastaja.app/api/v1/widget/9af82d20-966d-4f10-a4a9-1465a05a7e22/ysGAQ1n9sthccqmoTBIc",
+    "hintaHaku": "Buffetlounas (\\d+,\\d\\d) ?€",
+    "aikaHaku": "Lounas: (\\d+[.:]\\d\\d ?- ?\\d+[.:]\\d\\d)"
+  },
+  {
+    "id": "kamu",
+    "nimi": "Ravintola Kamu",
+    "sivu": "https://juvenes.fi/kamu/",
+    "tyyppi": "jamix",
+    "lahde": "https://fi.jamix.cloud/apps/menuservice/rest/haku/menu/93077/79?lang=fi",
+    "hintaHaku": "Buffet, muut (\\d+,\\d\\d) ?€",
+    "aikaHaku": "Lounas: ma.pe klo (\\d+[.:]\\d\\d ?- ?\\d+[.:]\\d\\d)"
+  }
+]

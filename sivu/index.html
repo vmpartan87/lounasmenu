@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lounasmenu</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍽️</text></svg>">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f3f5f2; --card: #ffffff; --text: #1d2721; --muted: #5c6a61;
+    --line: #dde3dd; --accent: #1f6b45; --warn: #8a4b00;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141a16; --card: #1e2621; --text: #e8eee9; --muted: #a0aea5;
+      --line: #323d36; --accent: #7fd0a4; --warn: #f0b469;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 20px 16px 28px; background: var(--bg); color: var(--text);
+    font: 15px/1.4 "Segoe UI", system-ui, -apple-system, sans-serif;
+  }
+  header, main, footer { max-width: 1180px; margin: 0 auto; }
+  header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 16px; margin-bottom: 16px; }
+  h1 { font-size: 1.5rem; line-height: 1.2; margin: 0; }
+  #paiva { font-size: 1.1rem; color: var(--accent); font-weight: 600; }
+  main { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); align-items: start; }
+  section { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
+  .otsikko { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0 12px; border-bottom: 1px solid var(--line); padding-bottom: 8px; margin-bottom: 8px; }
+  h2 { font-size: 1.1rem; margin: 0; }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  h2 a { text-decoration: none; }
+  h2 a:hover { text-decoration: underline; }
+  .tiedot { color: var(--muted); font-size: .88rem; }
+  ul { list-style: none; margin: 0; padding: 0; }
+  li { padding: 3px 0; overflow-wrap: anywhere; }
+  li.lisuke, .lisukkeet, .dieetit { color: var(--muted); }
+  li.lisuke { font-size: .9rem; }
+  .lisukkeet { display: block; font-size: .88rem; }
+  .dieetit { font-size: .78rem; margin-left: 4px; white-space: nowrap; }
+  .hinta { font-size: .85rem; font-weight: 600; margin-left: 6px; white-space: nowrap; }
+  .huom { color: var(--muted); font-size: .82rem; margin: 8px 0 0; }
+  .puuttuu { margin: 4px 0; }
+  .varoitus { color: var(--warn); }
+  footer { margin-top: 16px; color: var(--muted); font-size: .82rem; }
+  footer p { margin: 4px 0; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Lounasmenu</h1>
+  <div id="paiva"></div>
+</header>
+<main id="listat" aria-live="polite"><p>Haetaan listoja…</p></main>
+<footer>
+  <p>G gluteeniton · L laktoositon · VL vähälaktoosinen · M maidoton · Mu munaton · K kasvis · V, VEG ja VEGAN vegaaninen</p>
+  <p>Merkinnät ovat ravintoloiden omia. Varmista allergiat aina ravintolasta. <span id="paivitetty"></span></p>
+</footer>
+
+<script>
+const aikavyohyke = 'Europe/Helsinki';
+const listat = document.getElementById('listat');
+
+function el(tag, luokka, teksti) {
+  const e = document.createElement(tag);
+  if (luokka) e.className = luokka;
+  if (teksti) e.textContent = teksti;
+  return e;
+}
+
+function linkki(osoite, teksti) {
+  const a = el('a', '', teksti);
+  a.href = osoite;
+  a.target = '_blank';
+  a.rel = 'noopener';
+  return a;
+}
+
+function ruokarivi(ruoka) {
+  const li = el('li', ruoka.lisuke ? 'lisuke' : '');
+  li.append(ruoka.nimi);
+  if (ruoka.dieetit) li.append(' ', el('span', 'dieetit', ruoka.dieetit));
+  if (ruoka.hinta) li.append(' ', el('span', 'hinta', ruoka.hinta));
+  if (ruoka.lisukkeet.length) {
+    const rivi = el('span', 'lisukkeet');
+    ruoka.lisukkeet.forEach((l, i) => {
+      if (i) rivi.append(' · ');
+      rivi.append(l.nimi);
+      if (l.dieetit) rivi.append(' ', el('span', 'dieetit', l.dieetit));
+    });
+    li.append(rivi);
+  }
+  return li;
+}
+
+function kortti(r, tanaan) {
+  const s = el('section');
+  const ots = el('div', 'otsikko');
+  const h2 = el('h2');
+  h2.append(linkki(r.sivu, r.nimi));
+  const tiedot = [];
+  if (r.hinta) tiedot.push(`Lounas ${r.hinta} €`);
+  if (r.aika) tiedot.push(`normaalisti klo ${r.aika.replace('-', '–')}`);
+  ots.append(h2, el('span', 'tiedot', tiedot.join(' · ')));
+  s.append(ots);
+
+  const paiva = r.paivat[tanaan];
+  if (paiva && paiva.ruoat.length) {
+    const ul = el('ul');
+    // Jos ruoan hinta on sama kuin lounaan hinta, sitä ei toisteta joka rivillä.
+    paiva.ruoat.forEach(x => ul.append(ruokarivi({ ...x, hinta: x.hinta === `${r.hinta} €` ? '' : x.hinta })));
+    s.append(ul);
+    if (r.viikkolista) s.append(el('p', 'huom', 'Ravintolan listassa on vain viikonpäivät, ei päivämääriä. Tarkista arkipyhät ravintolasta.'));
+  } else {
+    const p = el('p', 'puuttuu' + (r.virhe ? ' varoitus' : ''));
+    p.append(
+      paiva && paiva.suljettu ? 'Suljettu tänään. ' :
+      r.virhe ? 'Listan haku ei onnistunut. ' : 'Tälle päivälle ei ole lounaslistaa. ',
+      linkki(r.sivu, 'Katso ravintolan sivulta')
+    );
+    s.append(p);
+  }
+  return s;
+}
+
+async function nayta() {
+  const nyt = new Date();
+  const tanaan = new Intl.DateTimeFormat('sv-SE', { timeZone: aikavyohyke }).format(nyt);
+  const pvm = new Intl.DateTimeFormat('fi-FI', { timeZone: aikavyohyke, day: 'numeric', month: 'numeric', year: 'numeric' }).format(nyt);
+  const viikonpaiva = new Intl.DateTimeFormat('fi-FI', { timeZone: aikavyohyke, weekday: 'long' }).format(nyt);
+  document.getElementById('paiva').textContent = viikonpaiva.charAt(0).toUpperCase() + viikonpaiva.slice(1) + ' ' + pvm;
+  try {
+    const vastaus = await fetch('listat.json?t=' + nyt.getTime(), { cache: 'no-store' });
+    if (!vastaus.ok) throw new Error(vastaus.status);
+    const data = await vastaus.json();
+    listat.replaceChildren(...data.ravintolat.map(r => kortti(r, tanaan)));
+    const aika = new Intl.DateTimeFormat('fi-FI', { timeZone: aikavyohyke, day: 'numeric', month: 'numeric', hour: '2-digit', minute: '2-digit' }).format(new Date(data.paivitetty));
+    document.getElementById('paivitetty').textContent = `Listat haettu ${aika}.`;
+  } catch (e) {
+    listat.replaceChildren(el('p', 'varoitus', 'Listoja ei saatu ladattua. Päivitä sivu hetken kuluttua.'));
+  }
+}
+
+nayta();
+// Auki jätetty välilehti päivittyy, kun siihen palataan.
+document.addEventListener('visibilitychange', () => { if (!document.hidden) nayta(); });
+</script>
+</body>
+</html>
