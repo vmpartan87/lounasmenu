@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lounasmenu</title>
+<title>Vaihtuvat lounasmenut Pasilan ympäristössä</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍽️</text></svg>">
 <style>
   :root {
@@ -22,17 +22,19 @@
     margin: 0; padding: 20px 16px 28px; background: var(--bg); color: var(--text);
     font: 15px/1.4 "Segoe UI", system-ui, -apple-system, sans-serif;
   }
-  header, main, footer { max-width: 1180px; margin: 0 auto; }
+  header, main, footer { max-width: 1560px; margin: 0 auto; }
   header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 16px; margin-bottom: 16px; }
   h1 { font-size: 1.5rem; line-height: 1.2; margin: 0; }
   #paiva { font-size: 1.1rem; color: var(--accent); font-weight: 600; }
-  main { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); align-items: start; }
+  main { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 350px), 1fr)); align-items: start; }
   section { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
   .otsikko { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0 12px; border-bottom: 1px solid var(--line); padding-bottom: 8px; margin-bottom: 8px; }
   h2 { font-size: 1.1rem; margin: 0; }
   a { color: var(--accent); text-underline-offset: 3px; }
   h2 a { text-decoration: none; }
   h2 a:hover { text-decoration: underline; }
+  .sijainti { font-size: .8rem; font-weight: 400; margin-left: 6px; white-space: nowrap; }
+  .ryhma { display: block; color: var(--muted); font-size: .78rem; font-weight: 600; }
   .tiedot { color: var(--muted); font-size: .88rem; }
   ul { list-style: none; margin: 0; padding: 0; }
   li { padding: 3px 0; overflow-wrap: anywhere; }
@@ -50,12 +52,12 @@
 </head>
 <body>
 <header>
-  <h1>Lounasmenu</h1>
+  <h1>Vaihtuvat lounasmenut Pasilan ympäristössä</h1>
   <div id="paiva"></div>
 </header>
 <main id="listat" aria-live="polite"><p>Haetaan listoja…</p></main>
 <footer>
-  <p>G gluteeniton · L laktoositon · VL vähälaktoosinen · M maidoton · Mu munaton · K kasvis · V, VEG ja VEGAN vegaaninen</p>
+  <p>G gluteeniton · L laktoositon · VL vähälaktoosinen · M maidoton · Mu munaton · K kasvis · V, VE, VEG ja VEGAN vegaaninen</p>
   <p>Merkinnät ovat ravintoloiden omia. Varmista allergiat aina ravintolasta. <span id="paivitetty"></span></p>
 </footer>
 
@@ -80,6 +82,7 @@ function linkki(osoite, teksti) {
 
 function ruokarivi(ruoka) {
   const li = el('li', ruoka.lisuke ? 'lisuke' : '');
+  if (ruoka.ryhma) li.append(el('span', 'ryhma', ruoka.ryhma));
   li.append(ruoka.nimi);
   if (ruoka.dieetit) li.append(' ', el('span', 'dieetit', ruoka.dieetit));
   if (ruoka.hinta) li.append(' ', el('span', 'hinta', ruoka.hinta));
@@ -100,9 +103,17 @@ function kortti(r, tanaan) {
   const ots = el('div', 'otsikko');
   const h2 = el('h2');
   h2.append(linkki(r.sivu, r.nimi));
+  if (r.osoite) {
+    const kartta = linkki('https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(`${r.nimi}, ${r.osoite}`), '(sijainti)');
+    kartta.className = 'sijainti';
+    kartta.title = `${r.osoite}, avaa Google Mapsissa`;
+    kartta.setAttribute('aria-label', `${r.nimi}, sijainti Google Mapsissa`);
+    h2.append(' ', kartta);
+  }
   const tiedot = [];
   if (r.hinta) tiedot.push(`Lounas ${r.hinta} €`);
-  if (r.aika) tiedot.push(`normaalisti klo ${r.aika.replace('-', '–')}`);
+  const aika = r.aikaPe && new Date(tanaan).getUTCDay() === 5 ? r.aikaPe : r.aika;
+  if (aika) tiedot.push(`normaalisti klo ${aika.replace('-', '–')}`);
   ots.append(h2, el('span', 'tiedot', tiedot.join(' · ')));
   s.append(ots);
 

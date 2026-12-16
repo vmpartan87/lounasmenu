@@ -3,6 +3,7 @@
     "id": "dylan-bole",
     "nimi": "Dylan Böle",
     "sivu": "https://www.dylan.fi/bole",
+    "osoite": "Pasilankatu 10, 00240 Helsinki",
     "tyyppi": "lounastaja",
     "lahde": "https://lounastaja.app/api/v1/widget/3aba0b64-0d43-41ea-b665-1d2d6c0f2d5e/VagmsEVAQAxeQVda3Rgz",
     "hintaHaku": "Lounas (\\d+,\\d\\d) ?€",
@@ -12,6 +13,7 @@
     "id": "akhanda",
     "nimi": "Akhanda Food and Bar",
     "sivu": "https://www.akhandafoodandbar.fi/",
+    "osoite": "Maistraatinportti 4, 00240 Helsinki",
     "tyyppi": "akhanda",
     "lahde": "https://www.akhandafoodandbar.fi/",
     "hintaHaku": "LUNCH BUFFET ?. ?(\\d+,\\d\\d) ?€",
@@ -21,6 +23,7 @@
     "id": "schnitzel",
     "nimi": "The Schnitzel",
     "sivu": "https://www.schnitzel.fi/lounas",
+    "osoite": "Firdonkatu 2, 00520 Helsinki",
     "tyyppi": "lounastaja",
     "lahde": "https://lounastaja.app/api/v1/widget/9af82d20-966d-4f10-a4a9-1465a05a7e22/ysGAQ1n9sthccqmoTBIc",
     "hintaHaku": "Buffetlounas (\\d+,\\d\\d) ?€",
@@ -30,9 +33,61 @@
     "id": "kamu",
     "nimi": "Ravintola Kamu",
     "sivu": "https://juvenes.fi/kamu/",
+    "osoite": "Höyrykatu 1, 00520 Helsinki",
     "tyyppi": "jamix",
     "lahde": "https://fi.jamix.cloud/apps/menuservice/rest/haku/menu/93077/79?lang=fi",
     "hintaHaku": "Buffet, muut (\\d+,\\d\\d) ?€",
     "aikaHaku": "Lounas: ma.pe klo (\\d+[.:]\\d\\d ?- ?\\d+[.:]\\d\\d)"
+  },
+  {
+    "id": "iso-paja",
+    "nimi": "Ravintola Iso Paja",
+    "sivu": "https://www.hhravintolat.fi/iso-paja/",
+    "osoite": "Radiokatu 3, 00240 Helsinki",
+    "tyyppi": "isopaja",
+    "lahde": "https://www.hhravintolat.fi/iso-paja/",
+    "hintaHaku": "Lounasbuffet / (\\d+,\\d\\d) ?€",
+    "aikaHaku": "Lounas ma.pe (\\d+[.:]\\d\\d ?[-–] ?\\d+[.:]\\d\\d)"
+  },
+  {
+    "id": "linkki",
+    "nimi": "Food & Co Linkki",
+    "sivu": "https://www.compass-group.fi/ravintolat-ja-ruokalistat/foodco/kaupungit/helsinki/linkki/",
+    "osoite": "Televisiokatu 4, 00240 Helsinki",
+    "tyyppi": "compass",
+    "lahde": "https://www.compass-group.fi/ravintolat-ja-ruokalistat/foodco/kaupungit/helsinki/linkki/",
+    "hintaHaku": "Lounasbuffet (\\d+,\\d\\d) ?€",
+    "aikaHaku": "Lounas tarjolla (\\d+[.:]\\d\\d ?[-–] ?\\d+[.:]\\d\\d)"
+  },
+  {
+    "id": "akavatalo",
+    "nimi": "Antell Akavatalo",
+    "sivu": "https://antell.fi/lounas/helsinki/akavatalo/#lounas",
+    "osoite": "Rautatieläisenkatu 6, 00520 Helsinki",
+    "tyyppi": "antell",
+    "lahde": "https://antell.fi/lounas/helsinki/akavatalo/",
+    "hintaHaku": "Lounasbuffet (\\d+,\\d\\d) ?€",
+    "aikaHaku": "Lounas Ma . Pe (\\d+[.:]\\d\\d ?[-–] ?\\d+[.:]\\d\\d)"
+  },
+  {
+    "id": "ratamestari",
+    "nimi": "Ratamestari",
+    "sivu": "https://delicatessen.fi/lounaslistat/lounasravintola-ratamestari/",
+    "osoite": "Ratamestarinkatu 11, 00520 Helsinki",
+    "tyyppi": "ratamestari",
+    "lahde": "https://delicatessen.fi/lounaslistat/lounasravintola-ratamestari/",
+    "hintaHaku": "Buffetlounas . (\\d+(?:,\\d\\d)?) ?€",
+    "aikaHaku": "Lounas arkisin klo (\\d+[.:]\\d\\d ?[-–] ?\\d+[.:]\\d\\d)"
+  },
+  {
+    "id": "piano",
+    "nimi": "Ravintola Piano",
+    "sivu": "https://www.ravintolapiano.fi/",
+    "osoite": "Pasilankatu 8, 00240 Helsinki",
+    "tyyppi": "piano",
+    "lahde": "https://www.ravintolapiano.fi/",
+    "hintaHaku": "Koko buffet (\\d+,\\d\\d) ?€",
+    "aikaHaku": "maanantai.torstai (\\d+[.:]\\d\\d ?[-–] ?\\d+[.:]\\d\\d)",
+    "aikaPeHaku": "Perjantaisin klo (\\d+[.:]\\d\\d ?[-–] ?\\d+[.:]\\d\\d)"
   }
 ]
