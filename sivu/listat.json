@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2026-12-18T09:39:56Z",
+  "paivitetty": "2026-12-18T12:59:21Z",
   "ravintolat": [
     {
       "id": "dylan-bole",
@@ -972,7 +972,7 @@
           "suljettu": false,
           "ruoat": [
             {
-              "nimi": "Tortilla herneproteiinista",
+              "nimi": "Kasvistortillat",
               "dieetit": "M, Mu, VEG",
               "hinta": "",
               "lisuke": false,
@@ -1001,7 +1001,7 @@
             },
             {
               "nimi": "Kala-perunavuoka",
-              "dieetit": "",
+              "dieetit": "G, L",
               "hinta": "",
               "lisuke": false,
               "lisukkeet": [
@@ -1017,22 +1017,18 @@
           "suljettu": false,
           "ruoat": [
             {
-              "nimi": "Tofu-linssi-bataatticurry",
+              "nimi": "Luomutofua kookos-currykastikeessa",
               "dieetit": "G, M, Mu, VEG",
               "hinta": "",
               "lisuke": false,
               "lisukkeet": [
                 {
-                  "nimi": "Vegaanista kurkku-kaurajogurttikastiketta",
+                  "nimi": "Täysjyväriisiä",
                   "dieetit": "G, M, Mu, VEG"
                 },
                 {
                   "nimi": "Paahdettuja rakuunaporkkanoita",
                   "dieetit": "G, L, M, Mu, VEG"
-                },
-                {
-                  "nimi": "Keitettyjä perunoita",
-                  "dieetit": "G, M, Mu, VEG"
                 }
               ]
             },
@@ -1043,7 +1039,7 @@
               "lisuke": false,
               "lisukkeet": [
                 {
-                  "nimi": "Keitettyjä perunoita",
+                  "nimi": "Täysjyväriisiä",
                   "dieetit": "G, M, Mu, VEG"
                 },
                 {
@@ -1064,7 +1060,7 @@
               "lisuke": false,
               "lisukkeet": [
                 {
-                  "nimi": "Basmatiriisiä",
+                  "nimi": "Täysjyväriisiä",
                   "dieetit": "G, M, Mu, VEG"
                 },
                 {
@@ -1105,7 +1101,11 @@
                   "dieetit": "G, M, Mu, VEG"
                 },
                 {
-                  "nimi": "Romanescoa, maissia ja porkkanaa",
+                  "nimi": "Täysjyväriisiä",
+                  "dieetit": "G, M, Mu, VEG"
+                },
+                {
+                  "nimi": "Paahdettuja kasviksia",
                   "dieetit": "G, M, Mu, VEG"
                 }
               ]
@@ -1125,7 +1125,7 @@
                   "dieetit": "G, L, Mu"
                 },
                 {
-                  "nimi": "Romanescoa, maissia ja porkkanaa",
+                  "nimi": "Paahdettuja kasviksia",
                   "dieetit": "G, M, Mu, VEG"
                 }
               ]
@@ -1718,117 +1718,35 @@
       "viikkolista": false,
       "virhe": false,
       "paivat": {
-        "2026-12-14": {
+        "2026-12-21": {
           "suljettu": false,
           "ruoat": [
             {
-              "nimi": "Riistapyöryköitä",
-              "dieetit": "L, M",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Lohipastaa",
-              "dieetit": "L",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Itte tehtyjä kukkakaaliwingsejä",
-              "dieetit": "L, M, VEG",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Pinaatti-parsakeittoa",
-              "dieetit": "L",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Juuresmuusia",
+              "nimi": "Creamy chicken piccata – kermaista sitruunakanaa",
               "dieetit": "G, L",
               "hinta": "",
-              "lisuke": true,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Paahdettua paprikaa ja munakoisoa",
-              "dieetit": "G, L, M, VEG",
-              "hinta": "",
-              "lisuke": true,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Kermaista pekonikastiketta",
-              "dieetit": "G, L",
-              "hinta": "",
-              "lisuke": true,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Avokado-kermaviilikastiketta",
-              "dieetit": "G, L",
-              "hinta": "",
-              "lisuke": true,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Kuningatarrahkaa",
-              "dieetit": "G, L",
-              "hinta": "",
-              "lisuke": true,
-              "lisukkeet": []
-            }
-          ]
-        },
-        "2026-12-15": {
-          "suljettu": false,
-          "ruoat": [
-            {
-              "nimi": "Palapaistia",
-              "dieetit": "L",
-              "hinta": "",
               "lisuke": false,
               "lisukkeet": []
             },
             {
-              "nimi": "Itte tehtyjä kanamurekepihvejä meksikolaisittain",
+              "nimi": "Misokastikkeella glaseerattua possunniskaa",
               "dieetit": "G, L, M",
               "hinta": "",
               "lisuke": false,
               "lisukkeet": []
             },
             {
-              "nimi": "Shakshuka – tomaattista kasvispannua kananmunilla",
-              "dieetit": "G, L, M",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Kesäkurpitsa-fenkolikeittoa",
+              "nimi": "Itte tehtyjä falafelpihvejä",
               "dieetit": "G, L",
               "hinta": "",
               "lisuke": false,
               "lisukkeet": []
             },
             {
-              "nimi": "Grilliperunoita",
+              "nimi": "Vihreää curry-tofukeittoa",
               "dieetit": "G, L, M, VEG",
               "hinta": "",
-              "lisuke": true,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Paahdettua parsakaalia",
-              "dieetit": "G, L, M, VEG",
-              "hinta": "",
-              "lisuke": true,
+              "lisuke": false,
               "lisukkeet": []
             },
             {
@@ -1839,82 +1757,96 @@
               "lisukkeet": []
             },
             {
-              "nimi": "Kurkkuraitaa",
+              "nimi": "Puutarhurin grillattuja kasviksia",
+              "dieetit": "G, L, M, VEG",
+              "hinta": "",
+              "lisuke": true,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Maalaislohkoperunoita",
+              "dieetit": "G, L, M, VEG",
+              "hinta": "",
+              "lisuke": true,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Basilika-jugurttikastiketta",
               "dieetit": "G, L",
               "hinta": "",
               "lisuke": true,
               "lisukkeet": []
             },
             {
-              "nimi": "Mangoa ja tahmeaa riisiä",
-              "dieetit": "G, L, M, VEG",
+              "nimi": "Pappilan hätävaraa",
+              "dieetit": "L",
               "hinta": "",
               "lisuke": true,
               "lisukkeet": []
             }
           ]
         },
-        "2026-12-16": {
+        "2026-12-22": {
           "suljettu": false,
           "ruoat": [
             {
-              "nimi": "Antellin lasagnea",
+              "nimi": "Kalakormaa",
+              "dieetit": "G, L",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Itte tehtyjä nduja maustettuja jauhelihapihvejä",
               "dieetit": "L",
               "hinta": "",
               "lisuke": false,
               "lisukkeet": []
             },
             {
-              "nimi": "Italialaista kanakastiketta",
-              "dieetit": "G, L, M",
+              "nimi": "Ricotta-myskikurpitsarisottoa",
+              "dieetit": "G",
               "hinta": "",
               "lisuke": false,
               "lisukkeet": []
             },
             {
-              "nimi": "Itte tehtyjä yrtti-porkkanaohukaisia",
-              "dieetit": "L",
+              "nimi": "Tomaatti-mozzarellakeittoa",
+              "dieetit": "G, L",
               "hinta": "",
               "lisuke": false,
               "lisukkeet": []
             },
             {
-              "nimi": "Punajuuri-vuohenjuustokeittoa",
-              "dieetit": "G, VL",
+              "nimi": "Gratinoitua perunaa",
+              "dieetit": "G, L",
               "hinta": "",
-              "lisuke": false,
+              "lisuke": true,
               "lisukkeet": []
             },
             {
-              "nimi": "Kukkakaali-papulisäkettä",
+              "nimi": "Grillattua kesäkurpitsaa",
               "dieetit": "G, L, M, VEG",
               "hinta": "",
               "lisuke": true,
               "lisukkeet": []
             },
             {
-              "nimi": "Perunoita",
+              "nimi": "Pinaattiriisiä",
               "dieetit": "G, L, M, VEG",
               "hinta": "",
               "lisuke": true,
               "lisukkeet": []
             },
             {
-              "nimi": "Täysjyväriisiä",
-              "dieetit": "G, L, M, VEG",
+              "nimi": "Valkosipulijogurttia",
+              "dieetit": "G, L",
               "hinta": "",
               "lisuke": true,
               "lisukkeet": []
             },
             {
-              "nimi": "Puolukkasurvosta",
-              "dieetit": "G, L, M, VEG",
-              "hinta": "",
-              "lisuke": true,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Mansikka-raparperikiisseliä",
+              "nimi": "Mustaherukka-vadelmakiisseliä",
               "dieetit": "G, L, M, VEG",
               "hinta": "",
               "lisuke": true,
@@ -1929,47 +1861,40 @@
             }
           ]
         },
-        "2026-12-17": {
+        "2026-12-23": {
           "suljettu": false,
           "ruoat": [
             {
-              "nimi": "Joulukinkkua",
-              "dieetit": "G, L, M",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Choronkalaa",
-              "dieetit": "G, VL",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Kookos vege höystö",
-              "dieetit": "G, L, M",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Imellettyä perunalaatikkoa",
-              "dieetit": "L",
-              "hinta": "",
-              "lisuke": true,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Porkkanalaatikkoa",
+              "nimi": "Kievin kanaa",
               "dieetit": "G, L",
               "hinta": "",
-              "lisuke": true,
+              "lisuke": false,
               "lisukkeet": []
             },
             {
-              "nimi": "Lanttulaatikkoa",
+              "nimi": "Makkarakastiketta",
               "dieetit": "L",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Härkis-lehtikaalimoussakaa",
+              "dieetit": "G, L",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Täyteläistä mustajuurikeittoa",
+              "dieetit": "G, L",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Basmatiriisiä",
+              "dieetit": "G, L, M, VEG",
               "hinta": "",
               "lisuke": true,
               "lisukkeet": []
@@ -1982,35 +1907,28 @@
               "lisukkeet": []
             },
             {
-              "nimi": "Graavikirjolohi",
-              "dieetit": "G, L, M",
+              "nimi": "Höyrytettyjä neulapapuja",
+              "dieetit": "G, L, M, VEG",
               "hinta": "",
               "lisuke": true,
               "lisukkeet": []
             },
             {
-              "nimi": "Sillikaviaari",
+              "nimi": "Perunamuusia",
               "dieetit": "G, L",
               "hinta": "",
               "lisuke": true,
               "lisukkeet": []
             },
             {
-              "nimi": "Tirsh silakka",
+              "nimi": "Currymajoneesia",
               "dieetit": "G, L, M",
               "hinta": "",
               "lisuke": true,
               "lisukkeet": []
             },
             {
-              "nimi": "Suklaa-taatelikakkua",
-              "dieetit": "G, L",
-              "hinta": "",
-              "lisuke": true,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Mandariinimousse",
+              "nimi": "Ananas-riisivaahto",
               "dieetit": "G, L",
               "hinta": "",
               "lisuke": true,
@@ -2018,68 +1936,143 @@
             }
           ]
         },
-        "2026-12-18": {
+        "2026-12-24": {
           "suljettu": false,
           "ruoat": [
             {
-              "nimi": "Blackened-maustettuja kananfileitä",
-              "dieetit": "G, L, M",
+              "nimi": "Kana-vuohenjuustorisottoa",
+              "dieetit": "G, VL",
               "hinta": "",
               "lisuke": false,
               "lisukkeet": []
             },
             {
-              "nimi": "Siemenleivitettyjä rapeita seitifileitä",
+              "nimi": "Jauhelihatortilloja",
               "dieetit": "L, M",
               "hinta": "",
               "lisuke": false,
               "lisukkeet": []
             },
             {
-              "nimi": "Itte tehtyjä juurespihvejä",
-              "dieetit": "G, L, M",
+              "nimi": "Kirjolohi-fenkolikeittoa",
+              "dieetit": "G, L",
               "hinta": "",
               "lisuke": false,
               "lisukkeet": []
             },
             {
-              "nimi": "Kookos-porkkanasosekeittoa",
+              "nimi": "Meksikolaisia kasvistortilloja",
+              "dieetit": "L, M, VEG",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Parsakeittoa",
+              "dieetit": "G, L",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Paahdettuja grilliperunoita",
+              "dieetit": "G, L, M, VEG",
+              "hinta": "",
+              "lisuke": true,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Paistettua vihannesriisiä",
+              "dieetit": "G, L, M, VEG",
+              "hinta": "",
+              "lisuke": true,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Paahdettua ruusukaalia",
+              "dieetit": "G, L, M, VEG",
+              "hinta": "",
+              "lisuke": true,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Guacamolea",
+              "dieetit": "G, L",
+              "hinta": "",
+              "lisuke": true,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Puolukka-karpalokukkoa",
+              "dieetit": "L",
+              "hinta": "",
+              "lisuke": true,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Vaniljakastiketta",
+              "dieetit": "G",
+              "hinta": "",
+              "lisuke": true,
+              "lisukkeet": []
+            }
+          ]
+        },
+        "2026-12-25": {
+          "suljettu": false,
+          "ruoat": [
+            {
+              "nimi": "Burgereita aurajuustolla ja omenamajoneesilla",
+              "dieetit": "L",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Lohi-ruishampurilaisia",
+              "dieetit": "",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Kana-pastavuokaa",
+              "dieetit": "L",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Cheddar-kasvisburgereita",
+              "dieetit": "L",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Myskikurpitsakeittoa",
               "dieetit": "G, L, M, VEG",
               "hinta": "",
               "lisuke": false,
               "lisukkeet": []
             },
             {
-              "nimi": "Lankkuperunoita",
+              "nimi": "Maalaislohkoperunoita",
               "dieetit": "G, L, M, VEG",
               "hinta": "",
               "lisuke": true,
               "lisukkeet": []
             },
             {
-              "nimi": "Lämmintä perunasalaattia",
+              "nimi": "Paahdettua punajuurta",
               "dieetit": "G, L, M, VEG",
               "hinta": "",
               "lisuke": true,
               "lisukkeet": []
             },
             {
-              "nimi": "Ratatouille – uunikasviksia",
-              "dieetit": "G, L, M, VEG",
-              "hinta": "",
-              "lisuke": true,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Aiolia",
-              "dieetit": "G, L, M",
-              "hinta": "",
-              "lisuke": true,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Hedelmäsalaattia",
-              "dieetit": "G, L, M, VEG",
+              "nimi": "Paahtovanukasta",
+              "dieetit": "G, L",
               "hinta": "",
               "lisuke": true,
               "lisukkeet": []
