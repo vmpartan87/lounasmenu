@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2026-12-17T14:40:00Z",
+  "paivitetty": "2026-12-18T09:39:56Z",
   "ravintolat": [
     {
       "id": "dylan-bole",
@@ -268,74 +268,6 @@
       "viikkolista": true,
       "virhe": false,
       "paivat": {
-        "2026-12-17": {
-          "suljettu": false,
-          "ruoat": [
-            {
-              "nimi": "Basmatiriisi",
-              "dieetit": "L, G, VEGAN",
-              "hinta": "",
-              "lisuke": true,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Grilled garlic unniperuna",
-              "dieetit": "L, G, VEGAN",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Veg pakoda",
-              "dieetit": "L, VEGAN",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Alu gobi 🌶️",
-              "dieetit": "L, G, VEGAN",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Chicken tikka masala 🌶️🌶️",
-              "dieetit": "L, G",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Butter chicken",
-              "dieetit": "L, G",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Palak paneer",
-              "dieetit": "G",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Fish chilli 🌶️🌶️",
-              "dieetit": "L, G",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Kakku",
-              "dieetit": "",
-              "hinta": "",
-              "lisuke": true,
-              "lisukkeet": []
-            }
-          ]
-        },
         "2026-12-18": {
           "suljettu": false,
           "ruoat": [
@@ -594,6 +526,74 @@
             },
             {
               "nimi": "Prawn chilli 🌶️",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Kakku",
+              "dieetit": "",
+              "hinta": "",
+              "lisuke": true,
+              "lisukkeet": []
+            }
+          ]
+        },
+        "2026-12-24": {
+          "suljettu": false,
+          "ruoat": [
+            {
+              "nimi": "Basmatiriisi",
+              "dieetit": "L, G, VEGAN",
+              "hinta": "",
+              "lisuke": true,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Grilled garlic unniperuna",
+              "dieetit": "L, G, VEGAN",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Veg pakoda",
+              "dieetit": "L, VEGAN",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Alu gobi 🌶️",
+              "dieetit": "L, G, VEGAN",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Chicken tikka masala 🌶️🌶️",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Butter chicken",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Palak paneer",
+              "dieetit": "G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Fish chilli 🌶️🌶️",
               "dieetit": "L, G",
               "hinta": "",
               "lisuke": false,
@@ -968,55 +968,6 @@
       "viikkolista": false,
       "virhe": false,
       "paivat": {
-        "2026-12-17": {
-          "suljettu": false,
-          "ruoat": [
-            {
-              "nimi": "Vegaanista porkkana-pestolasagnettea",
-              "dieetit": "M, Mu, VEG",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": [
-                {
-                  "nimi": "Paahdettuja kasviksia",
-                  "dieetit": "G, M, Mu, VEG"
-                }
-              ]
-            },
-            {
-              "nimi": "Kananpoikaa tomaattisessa kerma-pippurikasviskastikkeessa",
-              "dieetit": "G, L, Mu",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": [
-                {
-                  "nimi": "Täysjyväriisiä",
-                  "dieetit": "G, M, Mu, VEG"
-                },
-                {
-                  "nimi": "Paahdettuja kasviksia",
-                  "dieetit": "G, M, Mu, VEG"
-                }
-              ]
-            },
-            {
-              "nimi": "Uunimakkaraa",
-              "dieetit": "G, L, Mu",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": [
-                {
-                  "nimi": "Keitettyjä perunoita",
-                  "dieetit": "G, M, Mu, VEG"
-                },
-                {
-                  "nimi": "Paahdettuja kasviksia",
-                  "dieetit": "G, M, Mu, VEG"
-                }
-              ]
-            }
-          ]
-        },
         "2026-12-18": {
           "suljettu": false,
           "ruoat": [
