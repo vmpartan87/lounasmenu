@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2026-12-21T07:29:38Z",
+  "paivitetty": "2026-12-21T12:37:17Z",
   "ravintolat": [
     {
       "id": "dylan-bole",
@@ -1078,7 +1078,7 @@
       "sivu": "https://www.compass-group.fi/ravintolat-ja-ruokalistat/foodco/kaupungit/helsinki/linkki/",
       "osoite": "Televisiokatu 4, 00240 Helsinki",
       "hinta": "13,90",
-      "aika": "10.30–13.00",
+      "aika": "10.30-13.00",
       "aikaPe": "",
       "viikkolista": false,
       "virhe": false,
@@ -1240,7 +1240,7 @@
       "sivu": "https://antell.fi/lounas/helsinki/akavatalo/#lounas",
       "osoite": "Rautatieläisenkatu 6, 00520 Helsinki",
       "hinta": "13,90",
-      "aika": "11.00–13.00",
+      "aika": "11.00-13.00",
       "aikaPe": "",
       "viikkolista": false,
       "virhe": false,
@@ -1614,7 +1614,7 @@
       "sivu": "https://delicatessen.fi/lounaslistat/lounasravintola-ratamestari/",
       "osoite": "Ratamestarinkatu 11, 00520 Helsinki",
       "hinta": "14,00",
-      "aika": "10.30–13.00",
+      "aika": "10.30-13.00",
       "aikaPe": "",
       "viikkolista": false,
       "virhe": false,
@@ -2010,6 +2010,1105 @@
               "dieetit": "G, L",
               "hinta": "",
               "lisuke": false,
+              "lisukkeet": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "studio10",
+      "nimi": "Ravintola Studio10",
+      "sivu": "https://nordrest.fi/restaurang/yle-studio10/",
+      "osoite": "Uutiskatu 8A, 00240 Helsinki",
+      "hinta": "14,00",
+      "aika": "10.45-14.00",
+      "aikaPe": "",
+      "viikkolista": false,
+      "virhe": false,
+      "paivat": {
+        "2026-12-21": {
+          "suljettu": false,
+          "ruoat": [
+            {
+              "nimi": "Kasvistortellineja salviavoilla",
+              "dieetit": "L",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Paneroitua turskaa & valkosipulimajoneesia",
+              "dieetit": "M",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Kanan rintafileetä curry-kastikkeella",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Porkkanalettuja & puolukkasurvosta",
+              "dieetit": "L",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            }
+          ]
+        },
+        "2026-12-22": {
+          "suljettu": false,
+          "ruoat": [
+            {
+              "nimi": "Sienilasagnea savujuustolla",
+              "dieetit": "L",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Talon lihapullia italialaiseen tapaan",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Kalafileetä fenkolilla ja appelsiinilla",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Tofua välimerelliseen tapaan",
+              "dieetit": "V, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            }
+          ]
+        },
+        "2026-12-23": {
+          "suljettu": true,
+          "ruoat": []
+        },
+        "2026-12-24": {
+          "suljettu": true,
+          "ruoat": []
+        },
+        "2026-12-25": {
+          "suljettu": true,
+          "ruoat": []
+        }
+      }
+    },
+    {
+      "id": "limone",
+      "nimi": "Limone Tripla",
+      "sivu": "https://tripla.limone.fi/lounas/",
+      "osoite": "Fredikanterassi 1, 00520 Helsinki",
+      "hinta": "",
+      "aika": "10.30-15.00",
+      "aikaPe": "",
+      "viikkolista": false,
+      "virhe": false,
+      "paivat": {
+        "2026-12-21": {
+          "suljettu": false,
+          "ruoat": [
+            {
+              "nimi": "Spaghetti alla carbonara",
+              "dieetit": "",
+              "hinta": "14,00 €",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "spaghetti, pancetta, kananmuna, parmesan, mustapippuri",
+                  "dieetit": ""
+                }
+              ]
+            },
+            {
+              "nimi": "Tagliatelle gamberetti",
+              "dieetit": "",
+              "hinta": "14,00 €",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "Tagliatelle pasta,katkarapu,kerma,sitruuna",
+                  "dieetit": ""
+                }
+              ]
+            },
+            {
+              "nimi": "Canneloni con carne",
+              "dieetit": "",
+              "hinta": "14,00 €",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "Uunisaa gratinoidut cannellonit, täyteenä jauhelihaa ja mortadellaa, tomaattikastikeessa ja mozarellalla viimeisteltynä",
+                  "dieetit": ""
+                }
+              ]
+            },
+            {
+              "nimi": "Risotto pollo aİ funghi",
+              "dieetit": "",
+              "hinta": "14,00 €",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "kana, herkkusieni, rucola, aurinkokuivaatut tomaatit, kerma, parmesan",
+                  "dieetit": ""
+                }
+              ]
+            },
+            {
+              "nimi": "Pizza peperoni piccante",
+              "dieetit": "",
+              "hinta": "14,00 €",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "tomaattikastike,mozzarella,pepperoni,jalapeno",
+                  "dieetit": ""
+                }
+              ]
+            },
+            {
+              "nimi": "Pizza diavola",
+              "dieetit": "VL",
+              "hinta": "14,00 €",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "tulinen salami, paprika, mozzarella",
+                  "dieetit": ""
+                }
+              ]
+            },
+            {
+              "nimi": "Scaloppine al limone",
+              "dieetit": "",
+              "hinta": "15,90 €",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "Porsaan ulkofilee, sitruuna-kastike, vihannekset ja perunat",
+                  "dieetit": ""
+                }
+              ]
+            }
+          ]
+        },
+        "2026-12-22": {
+          "suljettu": false,
+          "ruoat": [
+            {
+              "nimi": "Lasagne bolognese",
+              "dieetit": "VL",
+              "hinta": "14,00 €",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "talon jauhelihalasagne(Naudan)",
+                  "dieetit": ""
+                }
+              ]
+            },
+            {
+              "nimi": "Risotto frutti di mare",
+              "dieetit": "",
+              "hinta": "14,00 €",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "äyriäiset,katkarapu,sinisimpukka,tomaatti,persilja,valkosipuli",
+                  "dieetit": ""
+                }
+              ]
+            },
+            {
+              "nimi": "Pasta pollo e pesto",
+              "dieetit": "",
+              "hinta": "14,00 €",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "kana, pesto-tomaattikastike, paprikaa, parmesan",
+                  "dieetit": ""
+                }
+              ]
+            },
+            {
+              "nimi": "Pizza roma",
+              "dieetit": "",
+              "hinta": "14,00 €",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "palvikinkku, salami, pekoni, mozzarella",
+                  "dieetit": ""
+                }
+              ]
+            },
+            {
+              "nimi": "Pizza tonnara",
+              "dieetit": "VL",
+              "hinta": "14,00 €",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "tonnikala, punasipuli, oliivi, sitruuna",
+                  "dieetit": ""
+                }
+              ]
+            },
+            {
+              "nimi": "Pollo al gorgonzola",
+              "dieetit": "",
+              "hinta": "17,50 €",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "grillattu broileri, gorgonzolakastike, ranskalaiset ja lämpimät vihannekset",
+                  "dieetit": ""
+                }
+              ]
+            },
+            {
+              "nimi": "Insalata caprese con pollo",
+              "dieetit": "",
+              "hinta": "14,00 €",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "broileri, tuore mozzarella, basilika, salaatti, tomaatti, kurkku, pestokastiketta",
+                  "dieetit": ""
+                }
+              ]
+            }
+          ]
+        },
+        "2026-12-23": {
+          "suljettu": false,
+          "ruoat": [
+            {
+              "nimi": "Pasta con prosciutto e funghi",
+              "dieetit": "VL",
+              "hinta": "14,00 €",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "pasta, kinkku, herkkusieni, kerma, parmesan",
+                  "dieetit": ""
+                }
+              ]
+            },
+            {
+              "nimi": "Fettuchine. alla genovese",
+              "dieetit": "",
+              "hinta": "14,00 €",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "Fettuchine pasta, genovesepesto, kerma, parmesaani",
+                  "dieetit": ""
+                }
+              ]
+            },
+            {
+              "nimi": "Tagliatelle salmone e spinaci",
+              "dieetit": "",
+              "hinta": "14,00 €",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "Tagliatelle, pinaatti, savulohi, kerma, parmesaani",
+                  "dieetit": ""
+                }
+              ]
+            },
+            {
+              "nimi": "Pizza calabrese",
+              "dieetit": "",
+              "hinta": "12,00 €",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "pepperoni makkara,jalepeno,rucola",
+                  "dieetit": ""
+                }
+              ]
+            },
+            {
+              "nimi": "Pizza quattro formaggi",
+              "dieetit": "VL",
+              "hinta": "14,00 €",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "neljä eri juustoa",
+                  "dieetit": ""
+                }
+              ]
+            },
+            {
+              "nimi": "Scaloppe alla siciliana",
+              "dieetit": "",
+              "hinta": "17,50 €",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "grillattu porsaan ulkofilettä, gorgonzola, curry-kermakastikkeella",
+                  "dieetit": ""
+                }
+              ]
+            },
+            {
+              "nimi": "Insalata all tonno",
+              "dieetit": "",
+              "hinta": "14,00 €",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "raikas salaatti,tonnikala, kananmuna, tomaatti, kapris, sitruuna vinaigrette",
+                  "dieetit": ""
+                }
+              ]
+            }
+          ]
+        },
+        "2026-12-24": {
+          "suljettu": false,
+          "ruoat": [
+            {
+              "nimi": "Spaghetti ai gamberi",
+              "dieetit": "",
+              "hinta": "14,00 €",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "spaghetti, katkarapu, persilja, kirsikkatoomatti, valkosipuli",
+                  "dieetit": ""
+                }
+              ]
+            },
+            {
+              "nimi": "Pasta con pollo",
+              "dieetit": "",
+              "hinta": "14,00 €",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "broileri, tuore herkkusieni, aurajuusto, kerma, parmesanjuusto",
+                  "dieetit": ""
+                }
+              ]
+            },
+            {
+              "nimi": "Insalata di salmone",
+              "dieetit": "",
+              "hinta": "14,00 €",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "lohi, peruna, persilja, sitruuna",
+                  "dieetit": ""
+                }
+              ]
+            },
+            {
+              "nimi": "Pizza tonno e cipolla",
+              "dieetit": "",
+              "hinta": "14,00 €",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "tonnikala, punasipuli, tomaattikastike, mozzarella",
+                  "dieetit": ""
+                }
+              ]
+            },
+            {
+              "nimi": "Pizza amore mio",
+              "dieetit": "",
+              "hinta": "14,00 €",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "kinkku, ananas, aurajuusto",
+                  "dieetit": ""
+                }
+              ]
+            },
+            {
+              "nimi": "Scaloppa alla taormina",
+              "dieetit": "",
+              "hinta": "17,50 €",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "paistettu porsaan ulkofile, sitruunakastike ja kauden vihannekset",
+                  "dieetit": ""
+                }
+              ]
+            }
+          ]
+        },
+        "2026-12-25": {
+          "suljettu": false,
+          "ruoat": [
+            {
+              "nimi": "Pasta al tonno",
+              "dieetit": "",
+              "hinta": "14,00 €",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "penne pasta, tonnikala, kerma, herneitä, parmesaani, sitruunaraaste, tilli",
+                  "dieetit": ""
+                }
+              ]
+            },
+            {
+              "nimi": "Pasta alla norma",
+              "dieetit": "",
+              "hinta": "14,00 €",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "munakoiso, basilika, ricotta juusto, tuore tomaatti",
+                  "dieetit": ""
+                }
+              ]
+            },
+            {
+              "nimi": "Insalata caprese",
+              "dieetit": "",
+              "hinta": "14,00 €",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "raikas salaatti, tuore fior di latte Mozzarellajuusto, pesto, tomaatti kurkku, balsamico",
+                  "dieetit": ""
+                }
+              ]
+            },
+            {
+              "nimi": "Pizza roma",
+              "dieetit": "",
+              "hinta": "14,00 €",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "palvikinkku, salami, pekoni, mozzarella",
+                  "dieetit": ""
+                }
+              ]
+            },
+            {
+              "nimi": "Pizza mediterranea",
+              "dieetit": "VL",
+              "hinta": "14,00 €",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "munakoiso, oliivipesto, mozzarella, aurinkokuivattutomaatti",
+                  "dieetit": ""
+                }
+              ]
+            },
+            {
+              "nimi": "Grigliata mista (mix grill)",
+              "dieetit": "",
+              "hinta": "19,00 €",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "grillattua porsaan ulkofilettä, broilerin sisäfilettä ja naudan ulkofilettä",
+                  "dieetit": ""
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "vaunu",
+      "nimi": "Ravintola Vaunu",
+      "sivu": "https://jk-kitchen.fi/vaunu/",
+      "osoite": "Ratapihantie 9, 00520 Helsinki",
+      "hinta": "13,70",
+      "aika": "10.30-13.00",
+      "aikaPe": "",
+      "viikkolista": false,
+      "virhe": false,
+      "paivat": {
+        "2026-12-21": {
+          "suljettu": false,
+          "ruoat": [
+            {
+              "nimi": "Linssi-tomaattikeittoa",
+              "dieetit": "M, G, VE",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Kiovan kanaa",
+              "dieetit": "L",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Paahdettua tuoretta kotimaista kirjolohta",
+              "dieetit": "M, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Paistettua luomu kylmäsavutofua",
+              "dieetit": "M, G, VE",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Pehmisbaari",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            }
+          ]
+        },
+        "2026-12-22": {
+          "suljettu": false,
+          "ruoat": [
+            {
+              "nimi": "Chili-bataattisosekeittoa",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Jauhelihamureketta",
+              "dieetit": "L",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Paistettua puna-ahventa",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Uuniperunaa & vegaanista tofuskagenia",
+              "dieetit": "M, G, VE",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Pehmisbaari",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            }
+          ]
+        },
+        "2026-12-23": {
+          "suljettu": false,
+          "ruoat": [
+            {
+              "nimi": "Meksikolainen soija-papukeittoa",
+              "dieetit": "M, G, VE",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Kotimaista kananpoikaa suppilovahverokastikkeessa",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Haukiwallenberg",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "Piparjuuri-kermaviilikastiketta",
+                  "dieetit": "L, G"
+                }
+              ]
+            },
+            {
+              "nimi": "Nepalilaista kikherne-linssipataa",
+              "dieetit": "M, G, VE",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Pehmisbaari",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            }
+          ]
+        },
+        "2026-12-24": {
+          "suljettu": true,
+          "ruoat": []
+        },
+        "2026-12-25": {
+          "suljettu": true,
+          "ruoat": []
+        }
+      }
+    },
+    {
+      "id": "vire",
+      "nimi": "Ravintola Vire",
+      "sivu": "https://juvenes.fi/vire/",
+      "osoite": "Opastinsilta 12, 00520 Helsinki",
+      "hinta": "14,00",
+      "aika": "10.30-13.00",
+      "aikaPe": "",
+      "viikkolista": false,
+      "virhe": false,
+      "paivat": {
+        "2026-12-21": {
+          "suljettu": false,
+          "ruoat": [
+            {
+              "nimi": "Mausteinen tomaattikeitto",
+              "dieetit": "G, M, Mu, VEG",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Lihapyöryköitä",
+              "dieetit": "M",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "Meillä tehtyä perunamuusia",
+                  "dieetit": "G, L, Mu"
+                },
+                {
+                  "nimi": "Pippuri-kermakastiketta",
+                  "dieetit": "G, L, Mu"
+                }
+              ]
+            },
+            {
+              "nimi": "Kasvis-pastapaistosta ja pestoa",
+              "dieetit": "Mu",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Paahdettuja uunijuureksia",
+              "dieetit": "G, M, Mu",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Mariannemoussea",
+              "dieetit": "G, L, Mu",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            }
+          ]
+        },
+        "2026-12-22": {
+          "suljettu": false,
+          "ruoat": [
+            {
+              "nimi": "Juuressosekeittoa",
+              "dieetit": "G, M, Mu, VEG",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Kermaista savulohipastaa",
+              "dieetit": "L, Mu",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Kanan koipinuijia American Cajun",
+              "dieetit": "G, M, Mu",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "Paahdettuja perunoita",
+                  "dieetit": "G, M, Mu, VEG"
+                }
+              ]
+            },
+            {
+              "nimi": "Vuohenjuusto-pinaattilasagnea",
+              "dieetit": "L",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Timjamikasvikset",
+              "dieetit": "G, M, Mu",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Jälkiruokabuffet",
+              "dieetit": "",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "akseli",
+      "nimi": "Ravintola Akseli",
+      "sivu": "https://www.ninankeittio.fi/helsinki-ilmala-akseli/",
+      "osoite": "Ilmalankuja 3, 00240 Helsinki",
+      "hinta": "",
+      "aika": "10.30-13.30",
+      "aikaPe": "",
+      "viikkolista": false,
+      "virhe": false,
+      "paivat": {
+        "2026-12-21": {
+          "suljettu": false,
+          "ruoat": [
+            {
+              "nimi": "Haudutettua riisipuuroa",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": [],
+              "ryhma": "Puurobaari"
+            },
+            {
+              "nimi": "Raikasta Mojito-kananpoikaa ja lime-hunajajogurttia",
+              "dieetit": "L, G",
+              "hinta": "14,00 €",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Talon rapeita kalaleikkeitä ja chiliremouladea",
+              "dieetit": "L",
+              "hinta": "14,00 €",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Kookosriisiä, paahdettua perunaa ja myskikurpitsaa",
+              "dieetit": "M, G, VEG",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Talon kasvispihvejä ja yrtti-gurtti-kastiketta",
+              "dieetit": "M, G, VEG",
+              "hinta": "14,00 €",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Kermaista suppilovahverokeittoa",
+              "dieetit": "L, G",
+              "hinta": "12,80 €",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "Saaristolaiscrumblea",
+                  "dieetit": "M, VEG"
+                }
+              ]
+            },
+            {
+              "nimi": "Mariannehyvettä",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            }
+          ]
+        },
+        "2026-12-22": {
+          "suljettu": false,
+          "ruoat": [
+            {
+              "nimi": "Haudutettua uuniohrapuuroa",
+              "dieetit": "L",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": [],
+              "ryhma": "Puurobaari"
+            },
+            {
+              "nimi": "Paahdettua merilohta sitrus-valkoviini-hollandaise",
+              "dieetit": "L, G",
+              "hinta": "14,00 €",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Rapsakkaa maissikananpoikaa",
+              "dieetit": "M, G",
+              "hinta": "14,00 €",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "Bang Bang-kastiketta",
+                  "dieetit": "L, G"
+                }
+              ]
+            },
+            {
+              "nimi": "Sumakilla pöllytettyjä nappulaperunoita",
+              "dieetit": "M, G, VEG",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "Grillattua kesäkurpitsaa ja vuonankaalia",
+                  "dieetit": "M, G, VEG"
+                }
+              ]
+            },
+            {
+              "nimi": "Pinaatti-ricottacanneloneja Bechamel-kastikkeessa ja grillattuja tomaatteja",
+              "dieetit": "VL",
+              "hinta": "14,00 €",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Kuohkeata porkkana-appelsiinikeittoa",
+              "dieetit": "M, G, VEG",
+              "hinta": "12,80 €",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "Paahdettuja siemeniä",
+                  "dieetit": "M, G, VEG"
+                }
+              ]
+            },
+            {
+              "nimi": "Vohvelibaari",
+              "dieetit": "",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            }
+          ]
+        },
+        "2026-12-23": {
+          "suljettu": false,
+          "ruoat": [
+            {
+              "nimi": "Haudutettua Riisipuuroa",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": [],
+              "ryhma": "Puurobaari"
+            },
+            {
+              "nimi": "Sahramivoissa haudutettua puna-ahventa ja kauden kasviksia",
+              "dieetit": "L, G",
+              "hinta": "14,00 €",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Sticky Beef Bao Buneja ja lisukkeita",
+              "dieetit": "M",
+              "hinta": "14,00 €",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Kermaperunoita",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "Paahdettua parsakaalia ja punasipulia",
+                  "dieetit": "M, G, VEG"
+                }
+              ]
+            },
+            {
+              "nimi": "Sticky Muru Bao Buneja ja lisukkeita",
+              "dieetit": "M, VEG",
+              "hinta": "14,00 €",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Paahdettua maa-artisokkakeittoa",
+              "dieetit": "L, G",
+              "hinta": "12,80 €",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "Saaristolais crumblea",
+                  "dieetit": "M, VEG"
+                }
+              ]
+            },
+            {
+              "nimi": "Jälkiruokabuffet",
+              "dieetit": "",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            }
+          ]
+        },
+        "2026-12-24": {
+          "suljettu": true,
+          "ruoat": []
+        },
+        "2026-12-25": {
+          "suljettu": true,
+          "ruoat": []
+        }
+      }
+    },
+    {
+      "id": "factory-pasila",
+      "nimi": "Factory Pasila",
+      "sivu": "https://ravintolafactory.com/lounasravintolat/ravintolat/factory-pasila/",
+      "osoite": "Esterinportti 2, 00240 Helsinki",
+      "hinta": "13,70",
+      "aika": "10.30-14.00",
+      "aikaPe": "",
+      "viikkolista": false,
+      "virhe": true,
+      "paivat": {}
+    },
+    {
+      "id": "paattari",
+      "nimi": "Ravintola Päättäri",
+      "sivu": "https://nordrest.fi/restaurang/ravintola-paattari/",
+      "osoite": "Televisiokatu 11, 00240 Helsinki",
+      "hinta": "14,00",
+      "aika": "10.30-13.30",
+      "aikaPe": "",
+      "viikkolista": false,
+      "virhe": false,
+      "paivat": {
+        "2026-12-21": {
+          "suljettu": false,
+          "ruoat": [
+            {
+              "nimi": "Pastaa kermaisella liharagulla & parmesania",
+              "dieetit": "L",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Päättärin kalapihvit & kapris-smetanaa",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Paistettua halloumia & uunitomaatteja",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Yrttivoissa pyöräytettyjä perunoita / paahdettuja kasviksia",
+              "dieetit": "",
+              "hinta": "",
+              "lisuke": true,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Pehmis & lisukkeet",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": true,
+              "lisukkeet": []
+            }
+          ]
+        },
+        "2026-12-22": {
+          "suljettu": false,
+          "ruoat": [
+            {
+              "nimi": "Paistettua lohta & sahrami-valkoviinikastiketta",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Chorizopyöryköitä & makkaroita & mausteinen tomaattikastike",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Juustoinen kukkakaaligratiini tofun kera",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Perunapaistos / riisiä",
+              "dieetit": "",
+              "hinta": "",
+              "lisuke": true,
               "lisukkeet": []
             }
           ]
