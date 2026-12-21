@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2026-12-21T12:37:17Z",
+  "paivitetty": "2026-12-21T17:54:08Z",
   "ravintolat": [
     {
       "id": "dylan-bole",
@@ -2312,25 +2312,25 @@
               ]
             },
             {
-              "nimi": "Fettuchine. alla genovese",
+              "nimi": "Risotto con funghi e tartufo",
               "dieetit": "",
               "hinta": "14,00 €",
               "lisuke": false,
               "lisukkeet": [
                 {
-                  "nimi": "Fettuchine pasta, genovesepesto, kerma, parmesaani",
+                  "nimi": "metsäsienet, tryffeliöljy, parmesan",
                   "dieetit": ""
                 }
               ]
             },
             {
-              "nimi": "Tagliatelle salmone e spinaci",
+              "nimi": "Pasta al tonno",
               "dieetit": "",
               "hinta": "14,00 €",
               "lisuke": false,
               "lisukkeet": [
                 {
-                  "nimi": "Tagliatelle, pinaatti, savulohi, kerma, parmesaani",
+                  "nimi": "penne pasta, tonnikala, kerma, herneitä, parmesaani, sitruunaraaste, tilli",
                   "dieetit": ""
                 }
               ]
