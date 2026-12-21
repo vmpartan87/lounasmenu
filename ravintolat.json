@@ -89,5 +89,81 @@
     "hintaHaku": "Koko buffet (\\d+,\\d\\d) ?€",
     "aikaHaku": "maanantai.torstai (\\d+[.:]\\d\\d ?[-–] ?\\d+[.:]\\d\\d)",
     "aikaPeHaku": "Perjantaisin klo (\\d+[.:]\\d\\d ?[-–] ?\\d+[.:]\\d\\d)"
+  },
+  {
+    "id": "studio10",
+    "nimi": "Ravintola Studio10",
+    "sivu": "https://nordrest.fi/restaurang/yle-studio10/",
+    "osoite": "Uutiskatu 8A, 00240 Helsinki",
+    "tyyppi": "paivarivit",
+    "lahde": "https://nordrest.fi/restaurang/yle-studio10/",
+    "alue": "(?s)Lounaslista viikko.*?<div class=\"elementor-shortcode\">(?<sisalto>.*?)</div>",
+    "suomiViivanJalkeen": true,
+    "hintaHaku": "Lounaan hinta vuonna \\d{4} on (\\d+,\\d\\d) ?€",
+    "aikaHaku": "Ma-pe klo (\\d+[.:]\\d\\d ?[-–] ?\\d+[.:]\\d\\d)"
+  },
+  {
+    "id": "limone",
+    "nimi": "Limone Tripla",
+    "sivu": "https://tripla.limone.fi/lounas/",
+    "osoite": "Fredikanterassi 1, 00520 Helsinki",
+    "tyyppi": "limone",
+    "lahde": "https://tripla.limone.fi/lounas/",
+    "aikaHaku": "ma-pe klo (\\d+[.:]\\d\\d ?[-–] ?\\d+[.:]\\d\\d)"
+  },
+  {
+    "id": "vaunu",
+    "nimi": "Ravintola Vaunu",
+    "sivu": "https://jk-kitchen.fi/vaunu/",
+    "osoite": "Ratapihantie 9, 00520 Helsinki",
+    "tyyppi": "paivarivit",
+    "lahde": "https://jk-kitchen.fi/vaunu/",
+    "alue": "(?s)>Viikko \\d+\\s*</h2>.*?<div class=\"elementor-widget-container\">(?<sisalto>.*?)</div>",
+    "hintaHaku": "Lounasbufee (\\d+,\\d\\d) ?€",
+    "aikaHaku": "Lounas (\\d+[.:]\\d\\d ?[-–] ?\\d+[.:]\\d\\d)"
+  },
+  {
+    "id": "vire",
+    "nimi": "Ravintola Vire",
+    "sivu": "https://juvenes.fi/vire/",
+    "osoite": "Opastinsilta 12, 00520 Helsinki",
+    "tyyppi": "jamix",
+    "lahde": "https://fi.jamix.cloud/apps/menuservice/rest/haku/menu/93077/67?lang=fi",
+    "jamixTyyppi": 56,
+    "hintaHaku": "Buffetlounas (\\d+,\\d\\d) ?€",
+    "aikaHaku": "Lounas ?: klo (\\d+[.:]\\d\\d ?[-–] ?\\d+[.:]\\d\\d)"
+  },
+  {
+    "id": "akseli",
+    "nimi": "Ravintola Akseli",
+    "sivu": "https://www.ninankeittio.fi/helsinki-ilmala-akseli/",
+    "osoite": "Ilmalankuja 3, 00240 Helsinki",
+    "tyyppi": "paivarivit",
+    "lahde": "https://www.ninankeittio.fi/helsinki-ilmala-akseli/",
+    "alue": "(?s)>Lounaslista</h3></div><div class=\"fusion-text[^>]*>(?<sisalto>.*?)</div><div class=\"fusion-alert",
+    "aikaHaku": "Lounas klo (\\d+[.:]\\d\\d ?[-–] ?\\d+[.:]\\d\\d)"
+  },
+  {
+    "id": "factory-pasila",
+    "nimi": "Factory Pasila",
+    "sivu": "https://ravintolafactory.com/lounasravintolat/ravintolat/factory-pasila/",
+    "osoite": "Esterinportti 2, 00240 Helsinki",
+    "tyyppi": "paivarivit",
+    "lahde": "https://ravintolafactory.com/lounasravintolat/ravintolat/factory-pasila/",
+    "alue": "(?s)<div class='list'>(?<sisalto>.*?)<div class=\"wpcf7",
+    "hintaHaku": "Kotiruokabuffet (\\d+,\\d\\d) ?€",
+    "aikaHaku": "Lounasbuffet (\\d+[.:]\\d\\d ?[-–] ?\\d+[.:]\\d\\d)"
+  },
+  {
+    "id": "paattari",
+    "nimi": "Ravintola Päättäri",
+    "sivu": "https://nordrest.fi/restaurang/ravintola-paattari/",
+    "osoite": "Televisiokatu 11, 00240 Helsinki",
+    "tyyppi": "paivarivit",
+    "lahde": "https://nordrest.fi/restaurang/ravintola-paattari/",
+    "alue": "(?s)Lounaslista viikko.*?<div class=\"elementor-shortcode\">(?<sisalto>.*?)</div>",
+    "lihavoidutPaaruoat": true,
+    "hintaHaku": "Lounaan hinta vuonna \\d{4} on (\\d+,\\d\\d) ?€",
+    "aikaHaku": "Lounas: (\\d+[.:]\\d\\d ?[-–] ?\\d+[.:]\\d\\d)"
   }
 ]

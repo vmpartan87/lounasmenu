@@ -1,8 +1,8 @@
 # Lounasmenu
 
-Verkkosivu, joka näyttää kuluvan päivän lounaslistat: Dylan Böle, Akhanda Food and Bar, The Schnitzel, Ravintola Kamu, Ravintola Iso Paja, Food & Co Linkki, Antell Akavatalo, Ratamestari ja Ravintola Piano.
+Verkkosivu, joka näyttää kuluvan päivän lounaslistat: Dylan Böle, Akhanda Food and Bar, The Schnitzel, Ravintola Kamu, Ravintola Iso Paja, Food & Co Linkki, Antell Akavatalo, Ratamestari, Ravintola Piano, Ravintola Studio10, Limone Tripla, Ravintola Vaunu, Ravintola Vire, Ravintola Akseli, Factory Pasila ja Ravintola Päättäri.
 
-GitHub Actions hakee listat arkiaamuisin kolme kertaa ja julkaisee sivun GitHub Pagesissa.
+GitHub Actions hakee listat kerran tunnissa ja julkaisee sivun GitHub Pagesissa.
 
 ## Käyttöönotto
 
@@ -26,6 +26,7 @@ Listat voi hakea heti uudelleen: **Actions → Päivitä lounaslistat → Run wo
 ## Hyvä tietää
 
 - Akhandan listassa on vain viikonpäivät, joten sivu ei tunnista sen poikkeuksia, kuten arkipyhiä.
-- Sivu näyttää vain selitteessä olevat merkinnät. Muut merkinnät, kuten A (allergeeneja) ja ILM, jätetään pois.
+- Sivu näyttää vain selitteessä olevat merkinnät. Muut merkinnät, kuten A (allergeeneja), ILM, KM ja VS, jätetään pois.
+- Studio10:n, Päättärin, Vaunun, Akselin ja Factoryn henkilökunta kirjoittaa listat käsin. Jos kirjoitustapa muuttuu paljon, jokin ruoka voi näkyä väärin.
 - Lounasajat ovat normaaleja aukioloaikoja. Poikkeukset näkyvät ravintoloiden omilla sivuilla.
 - Jos ravintola vaihtaa listapalvelua tai uudistaa sivunsa, haku voi lakata toimimasta. Silloin sivu kertoo, ettei haku onnistunut.
