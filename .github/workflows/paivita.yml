@@ -2,10 +2,8 @@ name: Päivitä lounaslistat
 
 on:
   schedule:
-    # Ajat ovat UTC-aikaa: Suomessa talvella klo 5.17, 8.17 ja 9.47, kesällä tuntia myöhemmin.
-    - cron: '17 3 * * 1-5'
-    - cron: '17 6 * * 1-5'
-    - cron: '47 7 * * 1-5'
+    # GitHub käynnistää ajastetut ajot usein tunteja myöhässä, joten haku ajetaan joka tunti.
+    - cron: '17 * * * *'
   workflow_dispatch:
   push:
     branches: [main]
