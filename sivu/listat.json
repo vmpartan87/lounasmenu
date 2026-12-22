@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2026-12-21T17:54:08Z",
+  "paivitetty": "2026-12-22T00:31:06Z",
   "ravintolat": [
     {
       "id": "dylan-bole",
@@ -182,74 +182,6 @@
       "viikkolista": true,
       "virhe": false,
       "paivat": {
-        "2026-12-21": {
-          "suljettu": false,
-          "ruoat": [
-            {
-              "nimi": "Basmatiriisi",
-              "dieetit": "L, G, VEGAN",
-              "hinta": "",
-              "lisuke": true,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Keitetyt kasvikset",
-              "dieetit": "L, G, VEGAN",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Veg pakoda",
-              "dieetit": "L, VEGAN",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Fish oyster sauce",
-              "dieetit": "L, G",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Sag tofu",
-              "dieetit": "L, G, VEGAN",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Kasvis kofta",
-              "dieetit": "L, G",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Butter chicken",
-              "dieetit": "L, G",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Lamb kadai",
-              "dieetit": "L, G",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Kakku",
-              "dieetit": "",
-              "hinta": "",
-              "lisuke": true,
-              "lisukkeet": []
-            }
-          ]
-        },
         "2026-12-22": {
           "suljettu": false,
           "ruoat": [
@@ -515,6 +447,74 @@
             },
             {
               "nimi": "Jaatelö",
+              "dieetit": "",
+              "hinta": "",
+              "lisuke": true,
+              "lisukkeet": []
+            }
+          ]
+        },
+        "2026-12-28": {
+          "suljettu": false,
+          "ruoat": [
+            {
+              "nimi": "Basmatiriisi",
+              "dieetit": "L, G, VEGAN",
+              "hinta": "",
+              "lisuke": true,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Keitetyt kasvikset",
+              "dieetit": "L, G, VEGAN",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Veg pakoda",
+              "dieetit": "L, VEGAN",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Fish oyster sauce",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Sag tofu",
+              "dieetit": "L, G, VEGAN",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Kasvis kofta",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Butter chicken",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Lamb kadai",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Kakku",
               "dieetit": "",
               "hinta": "",
               "lisuke": true,
@@ -798,43 +798,6 @@
       "viikkolista": false,
       "virhe": false,
       "paivat": {
-        "2026-12-21": {
-          "suljettu": false,
-          "ruoat": [
-            {
-              "nimi": "Seitan Madras",
-              "dieetit": "L, M, Mu, VEG",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": [
-                {
-                  "nimi": "Täysjyväriisiä",
-                  "dieetit": "G, M, Mu, VEG"
-                },
-                {
-                  "nimi": "Paahdettuja kasviksia",
-                  "dieetit": "G, M, Mu, VEG"
-                }
-              ]
-            },
-            {
-              "nimi": "Broilermakkarakastiketta",
-              "dieetit": "G, L, Mu",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": [
-                {
-                  "nimi": "Keitettyjä perunoita",
-                  "dieetit": "G, M, Mu, VEG"
-                },
-                {
-                  "nimi": "Paahdettuja kasviksia",
-                  "dieetit": "G, M, Mu, VEG"
-                }
-              ]
-            }
-          ]
-        },
         "2026-12-22": {
           "suljettu": false,
           "ruoat": [
@@ -2698,55 +2661,6 @@
       "viikkolista": false,
       "virhe": false,
       "paivat": {
-        "2026-12-21": {
-          "suljettu": false,
-          "ruoat": [
-            {
-              "nimi": "Mausteinen tomaattikeitto",
-              "dieetit": "G, M, Mu, VEG",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Lihapyöryköitä",
-              "dieetit": "M",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": [
-                {
-                  "nimi": "Meillä tehtyä perunamuusia",
-                  "dieetit": "G, L, Mu"
-                },
-                {
-                  "nimi": "Pippuri-kermakastiketta",
-                  "dieetit": "G, L, Mu"
-                }
-              ]
-            },
-            {
-              "nimi": "Kasvis-pastapaistosta ja pestoa",
-              "dieetit": "Mu",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Paahdettuja uunijuureksia",
-              "dieetit": "G, M, Mu",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Mariannemoussea",
-              "dieetit": "G, L, Mu",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            }
-          ]
-        },
         "2026-12-22": {
           "suljettu": false,
           "ruoat": [
