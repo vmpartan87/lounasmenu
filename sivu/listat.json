@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2026-12-23T08:51:01Z",
+  "paivitetty": "2026-12-23T16:36:06Z",
   "ravintolat": [
     {
       "id": "dylan-bole",
@@ -2101,11 +2101,11 @@
             {
               "nimi": "Pizza calabrese",
               "dieetit": "",
-              "hinta": "12,00 €",
+              "hinta": "14,00 €",
               "lisuke": false,
               "lisukkeet": [
                 {
-                  "nimi": "pepperoni makkara,jalepeno,rucola",
+                  "nimi": "pepperoni makkara, jalapeno, rucola",
                   "dieetit": ""
                 }
               ]
@@ -2315,32 +2315,37 @@
       "viikkolista": false,
       "virhe": false,
       "paivat": {
-        "2026-12-21": {
+        "2026-12-28": {
           "suljettu": false,
           "ruoat": [
             {
-              "nimi": "Linssi-tomaattikeittoa",
+              "nimi": "Mausteinen linssikeitto",
               "dieetit": "M, G, VE",
               "hinta": "",
               "lisuke": false,
               "lisukkeet": []
             },
             {
-              "nimi": "Kiovan kanaa",
-              "dieetit": "L",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Paahdettua tuoretta kotimaista kirjolohta",
+              "nimi": "Paistettua kotimaista kanapojan paistia",
               "dieetit": "M, G",
               "hinta": "",
               "lisuke": false,
               "lisukkeet": []
             },
             {
-              "nimi": "Paistettua luomu kylmäsavutofua",
+              "nimi": "Paahdettua kotimaista kirjolohta",
+              "dieetit": "M, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "Valkoviinivoikastiketta",
+                  "dieetit": "L"
+                }
+              ]
+            },
+            {
+              "nimi": "Soijabolognaise",
               "dieetit": "M, G, VE",
               "hinta": "",
               "lisuke": false,
@@ -2355,77 +2360,37 @@
             }
           ]
         },
-        "2026-12-22": {
+        "2026-12-29": {
           "suljettu": false,
           "ruoat": [
             {
-              "nimi": "Chili-bataattisosekeittoa",
+              "nimi": "Porkkanasosekeittoa",
               "dieetit": "L, G",
               "hinta": "",
               "lisuke": false,
               "lisukkeet": []
             },
             {
-              "nimi": "Jauhelihamureketta",
-              "dieetit": "L",
+              "nimi": "Viljaporsaan kassleria Korean BBQ",
+              "dieetit": "M",
               "hinta": "",
               "lisuke": false,
               "lisukkeet": []
             },
             {
-              "nimi": "Paistettua puna-ahventa",
-              "dieetit": "L, G",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Uuniperunaa & vegaanista tofuskagenia",
-              "dieetit": "M, G, VE",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Pehmisbaari",
-              "dieetit": "L, G",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            }
-          ]
-        },
-        "2026-12-23": {
-          "suljettu": false,
-          "ruoat": [
-            {
-              "nimi": "Meksikolainen soija-papukeittoa",
-              "dieetit": "M, G, VE",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Kotimaista kananpoikaa suppilovahverokastikkeessa",
-              "dieetit": "L, G",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Haukiwallenberg",
+              "nimi": "Paistettua turskaa",
               "dieetit": "L, G",
               "hinta": "",
               "lisuke": false,
               "lisukkeet": [
                 {
-                  "nimi": "Piparjuuri-kermaviilikastiketta",
+                  "nimi": "Minttu-hernekastiketta",
                   "dieetit": "L, G"
                 }
               ]
             },
             {
-              "nimi": "Nepalilaista kikherne-linssipataa",
+              "nimi": "Tofua punaisessa thai curryssa",
               "dieetit": "M, G, VE",
               "hinta": "",
               "lisuke": false,
@@ -2440,11 +2405,52 @@
             }
           ]
         },
-        "2026-12-24": {
-          "suljettu": true,
-          "ruoat": []
+        "2026-12-30": {
+          "suljettu": false,
+          "ruoat": [
+            {
+              "nimi": "Juuressosekeittoa",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Jauhelihapullia jaloviinakermakastikkeessa",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Voissa paistettuja ruismuikkuja",
+              "dieetit": "L",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "Tilli-kermaviilikastiketta",
+                  "dieetit": "L, G"
+                }
+              ]
+            },
+            {
+              "nimi": "Myskikurpitsa-kikhernetaginea",
+              "dieetit": "M, G, VE",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Pehmisbaari",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            }
+          ]
         },
-        "2026-12-25": {
+        "2026-12-31": {
           "suljettu": true,
           "ruoat": []
         }
