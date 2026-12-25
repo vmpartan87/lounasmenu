@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2026-12-25T17:42:47Z",
+  "paivitetty": "2026-12-25T22:50:25Z",
   "ravintolat": [
     {
       "id": "dylan-bole",
@@ -182,74 +182,6 @@
       "viikkolista": true,
       "virhe": false,
       "paivat": {
-        "2026-12-25": {
-          "suljettu": false,
-          "ruoat": [
-            {
-              "nimi": "Basmatiriisi",
-              "dieetit": "L, G, VEGAN",
-              "hinta": "",
-              "lisuke": true,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Kasvis spring roll",
-              "dieetit": "L, VEGAN",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Matar paneer",
-              "dieetit": "G",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Tofu chilli 🌶️🌶️",
-              "dieetit": "L, G, VEGAN",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Chicken chilli 🌶️🌶️",
-              "dieetit": "L, G",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Butter chicken",
-              "dieetit": "L, G",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Lamb kofta 🌶️",
-              "dieetit": "L, G",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Kanamuna riisi",
-              "dieetit": "L, G",
-              "hinta": "",
-              "lisuke": true,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Jaatelö",
-              "dieetit": "",
-              "hinta": "",
-              "lisuke": true,
-              "lisukkeet": []
-            }
-          ]
-        },
         "2026-12-28": {
           "suljettu": false,
           "ruoat": [
@@ -515,6 +447,74 @@
             },
             {
               "nimi": "Kakku",
+              "dieetit": "",
+              "hinta": "",
+              "lisuke": true,
+              "lisukkeet": []
+            }
+          ]
+        },
+        "2027-01-01": {
+          "suljettu": false,
+          "ruoat": [
+            {
+              "nimi": "Basmatiriisi",
+              "dieetit": "L, G, VEGAN",
+              "hinta": "",
+              "lisuke": true,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Kasvis spring roll",
+              "dieetit": "L, VEGAN",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Matar paneer",
+              "dieetit": "G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Tofu chilli 🌶️🌶️",
+              "dieetit": "L, G, VEGAN",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Chicken chilli 🌶️🌶️",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Butter chicken",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Lamb kofta 🌶️",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Kanamuna riisi",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": true,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Jaatelö",
               "dieetit": "",
               "hinta": "",
               "lisuke": true,
