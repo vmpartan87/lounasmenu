@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2026-12-25T10:26:25Z",
+  "paivitetty": "2026-12-25T17:42:47Z",
   "ravintolat": [
     {
       "id": "dylan-bole",
@@ -1156,150 +1156,29 @@
       "nimi": "Antell Akavatalo",
       "sivu": "https://antell.fi/lounas/helsinki/akavatalo/#lounas",
       "osoite": "Rautatieläisenkatu 6, 00520 Helsinki",
-      "hinta": "13,90",
+      "hinta": "",
       "aika": "11.00-13.00",
       "aikaPe": "",
       "viikkolista": false,
       "virhe": false,
       "paivat": {
-        "2026-12-21": {
-          "suljettu": false,
-          "ruoat": [
-            {
-              "nimi": "Creamy chicken piccata – kermaista sitruunakanaa",
-              "dieetit": "G, L",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Misokastikkeella glaseerattua possunniskaa",
-              "dieetit": "G, L, M",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Itte tehtyjä falafelpihvejä",
-              "dieetit": "G, L",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Vihreää curry-tofukeittoa",
-              "dieetit": "G, L, M, VEG",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Juuresriisiä",
-              "dieetit": "G, L, M, VEG",
-              "hinta": "",
-              "lisuke": true,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Puutarhurin grillattuja kasviksia",
-              "dieetit": "G, L, M, VEG",
-              "hinta": "",
-              "lisuke": true,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Maalaislohkoperunoita",
-              "dieetit": "G, L, M, VEG",
-              "hinta": "",
-              "lisuke": true,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Basilika-jugurttikastiketta",
-              "dieetit": "G, L",
-              "hinta": "",
-              "lisuke": true,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Pappilan hätävaraa",
-              "dieetit": "L",
-              "hinta": "",
-              "lisuke": true,
-              "lisukkeet": []
-            }
-          ]
-        },
-        "2026-12-22": {
-          "suljettu": false,
-          "ruoat": [
-            {
-              "nimi": "Kalakormaa",
-              "dieetit": "G, L",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Itte tehtyjä nduja maustettuja jauhelihapihvejä",
-              "dieetit": "L",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Ricotta-myskikurpitsarisottoa",
-              "dieetit": "G",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Tomaatti-mozzarellakeittoa",
-              "dieetit": "G, L",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Gratinoitua perunaa",
-              "dieetit": "G, L",
-              "hinta": "",
-              "lisuke": true,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Grillattua kesäkurpitsaa",
-              "dieetit": "G, L, M, VEG",
-              "hinta": "",
-              "lisuke": true,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Pinaattiriisiä",
-              "dieetit": "G, L, M, VEG",
-              "hinta": "",
-              "lisuke": true,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Valkosipulijogurttia",
-              "dieetit": "G, L",
-              "hinta": "",
-              "lisuke": true,
-              "lisukkeet": []
-            }
-          ]
-        },
-        "2026-12-23": {
+        "2026-12-28": {
           "suljettu": false,
           "ruoat": []
         },
-        "2026-12-24": {
+        "2026-12-29": {
           "suljettu": false,
           "ruoat": []
         },
-        "2026-12-25": {
+        "2026-12-30": {
+          "suljettu": false,
+          "ruoat": []
+        },
+        "2026-12-31": {
+          "suljettu": false,
+          "ruoat": []
+        },
+        "2027-01-01": {
           "suljettu": false,
           "ruoat": []
         }
