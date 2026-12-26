@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2026-12-26T09:52:26Z",
+  "paivitetty": "2026-12-26T16:25:21Z",
   "ravintolat": [
     {
       "id": "dylan-bole",
@@ -1193,10 +1193,10 @@
       "sivu": "https://antell.fi/lounas/helsinki/akavatalo/#lounas",
       "osoite": "Rautatieläisenkatu 6, 00520 Helsinki",
       "hinta": "",
-      "aika": "11.00-13.00",
+      "aika": "",
       "aikaPe": "",
       "viikkolista": false,
-      "virhe": false,
+      "virhe": true,
       "paivat": {
         "2026-12-28": {
           "suljettu": false,
@@ -2224,11 +2224,11 @@
       "nimi": "Ravintola Vaunu",
       "sivu": "https://jk-kitchen.fi/vaunu/",
       "osoite": "Ratapihantie 9, 00520 Helsinki",
-      "hinta": "13,70",
-      "aika": "10.30-13.00",
+      "hinta": "",
+      "aika": "",
       "aikaPe": "",
       "viikkolista": false,
-      "virhe": false,
+      "virhe": true,
       "paivat": {
         "2026-12-28": {
           "suljettu": false,
@@ -2389,10 +2389,10 @@
       "sivu": "https://www.ninankeittio.fi/helsinki-ilmala-akseli/",
       "osoite": "Ilmalankuja 3, 00240 Helsinki",
       "hinta": "",
-      "aika": "10.30-13.30",
+      "aika": "",
       "aikaPe": "",
       "viikkolista": false,
-      "virhe": false,
+      "virhe": true,
       "paivat": {
         "2026-12-21": {
           "suljettu": false,
