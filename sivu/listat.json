@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2026-12-25T22:50:25Z",
+  "paivitetty": "2026-12-26T02:58:11Z",
   "ravintolat": [
     {
       "id": "dylan-bole",
@@ -12,106 +12,59 @@
       "viikkolista": false,
       "virhe": false,
       "paivat": {
-        "2026-12-21": {
+        "2026-12-28": {
           "suljettu": false,
           "ruoat": [
             {
-              "nimi": "Punajuuri-vuohenjuustokeitto",
-              "dieetit": "VL, G",
+              "nimi": "Paahdettu bataattikeitto",
+              "dieetit": "L, G",
               "hinta": "10,80 €",
               "lisuke": false,
               "lisukkeet": []
             },
             {
-              "nimi": "Mausteista härkä- ja soijapapua tomaatti-basilikakastikkeella V, G Riisi",
+              "nimi": "Vegaaninen nakkistroganoff",
               "dieetit": "V, G",
               "hinta": "15,00 €",
               "lisuke": false,
               "lisukkeet": []
             },
             {
-              "nimi": "Uunilohta redcurry kastikkeella",
-              "dieetit": "L, G",
+              "nimi": "Maukas jauhelihabolognese M, G Yrttispagetti",
+              "dieetit": "V",
               "hinta": "15,00 €",
               "lisuke": false,
               "lisukkeet": []
             },
             {
-              "nimi": "Dylanin Pyttipannua ja suolakurkkua",
-              "dieetit": "L, G",
-              "hinta": "15,00 €",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Seesami-sitruuna paahdetut perunat",
-              "dieetit": "V, G",
-              "hinta": "",
-              "lisuke": true,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "🧡Karamellisoitu jälkkäriherkku",
+              "nimi": "Kana cordon bleu-leikkeitä & tsatsikia",
               "dieetit": "L",
-              "hinta": "",
-              "lisuke": true,
-              "lisukkeet": []
-            }
-          ]
-        },
-        "2026-12-22": {
-          "suljettu": false,
-          "ruoat": [
-            {
-              "nimi": "Herkullinen kukkakaalisosekeitto",
-              "dieetit": "L, G",
-              "hinta": "10,80 €",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Vegaaninen kaalilaatikko siirapilla V, G Puolukka",
-              "dieetit": "V, G",
               "hinta": "15,00 €",
               "lisuke": false,
               "lisukkeet": []
             },
             {
-              "nimi": "Nepalilainen butter chicken, Kanaa pähkinäisessä voi-kastikkeessa",
-              "dieetit": "L, G",
-              "hinta": "15,00 €",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Tee se itse bulled beef hodarit; bbq nyhtöhärkää, punasipulia, maustekurkkua, paahdettu sipuli, paprika-punakaali coleslaw, cheddarmajoneesi, ranskalaiset perunat",
-              "dieetit": "",
-              "hinta": "15,00 €",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Basmatiriisi",
+              "nimi": "Keitetyt perunat lehtipersiljalla",
               "dieetit": "V, G",
               "hinta": "",
               "lisuke": true,
               "lisukkeet": []
             },
             {
-              "nimi": "🧡Churroja ja suklaakastiketta🧡",
-              "dieetit": "",
+              "nimi": "🧡Suklaavanukas",
+              "dieetit": "L, G",
               "hinta": "",
               "lisuke": true,
               "lisukkeet": []
             }
           ]
         },
-        "2026-12-23": {
+        "2026-12-29": {
           "suljettu": false,
           "ruoat": [
             {
-              "nimi": "Kermainen lohikeitto",
-              "dieetit": "L, G",
+              "nimi": "Kookos-rapukeitto M, G ja korianteria",
+              "dieetit": "",
               "hinta": "10,80 €",
               "lisuke": false,
               "lisukkeet": []
@@ -124,14 +77,14 @@
               "lisukkeet": []
             },
             {
-              "nimi": "Mausteista kebabia tomaattikastikkeessa M, G valkosipulijugurtti",
-              "dieetit": "L, G",
+              "nimi": "Possun hickory-mausteiset ribsit M, G Ranskalaiset perunat",
+              "dieetit": "V, G",
               "hinta": "15,00 €",
               "lisuke": false,
               "lisukkeet": []
             },
             {
-              "nimi": "Paneroitua broileria L Sitruuna-kermaviilikastike",
+              "nimi": "Kermaista mehevää currykanaa",
               "dieetit": "L, G",
               "hinta": "15,00 €",
               "lisuke": false,
@@ -145,7 +98,54 @@
               "lisukkeet": []
             },
             {
-              "nimi": "🧡Joulutorttu",
+              "nimi": "🧡Puolukkarahka",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": true,
+              "lisukkeet": []
+            }
+          ]
+        },
+        "2026-12-30": {
+          "suljettu": false,
+          "ruoat": [
+            {
+              "nimi": "Palsternakka-omenasosekeitto",
+              "dieetit": "L, G",
+              "hinta": "10,80 €",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Muchos nachos herkullisella paprika-paputäytteellä V, G Kaurafraiche",
+              "dieetit": "V, G",
+              "hinta": "15,00 €",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Muchos nachos; Naudan jauhelihaa, nachoja ja cheddarjuustoa",
+              "dieetit": "G",
+              "hinta": "15,00 €",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Sitruuna broileria välimeren tapaan",
+              "dieetit": "M, G",
+              "hinta": "15,00 €",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Basmatiriisi",
+              "dieetit": "V, G",
+              "hinta": "",
+              "lisuke": true,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "🧡Bölen mustikkapiirakka vaniljajäätelöllä",
               "dieetit": "L",
               "hinta": "",
               "lisuke": true,
@@ -153,19 +153,55 @@
             }
           ]
         },
-        "2026-12-24": {
+        "2026-12-31": {
+          "suljettu": false,
+          "ruoat": [
+            {
+              "nimi": "Creme ninon-tuorehernekeittoa valkoviinillä",
+              "dieetit": "L, G",
+              "hinta": "10,80 €",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Vegaaninakit vegaanisella dijonmajoneesilla V, G Bölen lämmin perunasalaatti",
+              "dieetit": "V, G",
+              "hinta": "15,00 €",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Uunilohta hollandaise-kastikkeella",
+              "dieetit": "L, G",
+              "hinta": "15,00 €",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Uuden vuoden herkkunakit ja dijonmajoneesi M, G Bölen lämmin perunasalaatti",
+              "dieetit": "M, G",
+              "hinta": "15,00 €",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "🧡Uuden vuoden herkkulajitelma🧡",
+              "dieetit": "",
+              "hinta": "",
+              "lisuke": true,
+              "lisukkeet": []
+            }
+          ]
+        },
+        "2027-01-01": {
           "suljettu": true,
           "ruoat": []
         },
-        "2026-12-25": {
+        "2027-01-02": {
           "suljettu": true,
           "ruoat": []
         },
-        "2026-12-26": {
-          "suljettu": true,
-          "ruoat": []
-        },
-        "2026-12-27": {
+        "2027-01-03": {
           "suljettu": true,
           "ruoat": []
         }
