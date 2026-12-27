@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2026-12-27T07:10:03Z",
+  "paivitetty": "2026-12-27T14:30:51Z",
   "ravintolat": [
     {
       "id": "dylan-bole",
@@ -1812,114 +1812,37 @@
               ]
             },
             {
-              "nimi": "Pasta pollo e pesto",
+              "nimi": "Pasta al pesto",
               "dieetit": "",
               "hinta": "14,00 €",
               "lisuke": false,
               "lisukkeet": [
                 {
-                  "nimi": "kana, pesto-tomaattikastike, paprikaa, parmesan",
+                  "nimi": "broileri, pesto, kerma, parmesanjuusto",
                   "dieetit": ""
                 }
               ]
             },
             {
-              "nimi": "Insalata siciliana",
-              "dieetit": "",
+              "nimi": "Gnocchi alla sorrentina",
+              "dieetit": "VL",
               "hinta": "14,00 €",
               "lisuke": false,
               "lisukkeet": [
                 {
-                  "nimi": "appelsini,fenkoli,punasipuli,oliivi,rucola,oliivioijy",
+                  "nimi": "gnocchi, tomaattikastike, mozzarella, basilika",
                   "dieetit": ""
                 }
               ]
             },
             {
-              "nimi": "Pizza americana",
-              "dieetit": "",
+              "nimi": "Insalata salmone",
+              "dieetit": "L, G",
               "hinta": "14,00 €",
               "lisuke": false,
               "lisukkeet": [
                 {
-                  "nimi": "tomaattikastike, mozzarellaraaste, kinku, ananas, aurajuusto",
-                  "dieetit": ""
-                }
-              ]
-            },
-            {
-              "nimi": "Pizza diavola",
-              "dieetit": "",
-              "hinta": "14,00 €",
-              "lisuke": false,
-              "lisukkeet": [
-                {
-                  "nimi": "salami, chili, mozzarella, tomaattikastike",
-                  "dieetit": ""
-                }
-              ]
-            },
-            {
-              "nimi": "Pollo alla milanese",
-              "dieetit": "",
-              "hinta": "17,50 €",
-              "lisuke": false,
-              "lisukkeet": [
-                {
-                  "nimi": "paistettu broilerin rintafilee, kermainen sienikastike",
-                  "dieetit": ""
-                }
-              ]
-            }
-          ]
-        },
-        "2026-12-29": {
-          "suljettu": false,
-          "ruoat": [
-            {
-              "nimi": "Canneloni con carne",
-              "dieetit": "",
-              "hinta": "14,00 €",
-              "lisuke": false,
-              "lisukkeet": [
-                {
-                  "nimi": "Uunisaa gratinoidut cannellonit, täyteenä jauhelihaa ja mortadellaa, tomaattikastikeessa ja mozarellalla viimeisteltynä",
-                  "dieetit": ""
-                }
-              ]
-            },
-            {
-              "nimi": "Spaghetti carbonara",
-              "dieetit": "",
-              "hinta": "14,00 €",
-              "lisuke": false,
-              "lisukkeet": [
-                {
-                  "nimi": "pekoni, kevyt kerma ja parmesanjuusto",
-                  "dieetit": ""
-                }
-              ]
-            },
-            {
-              "nimi": "Insalata tonnara",
-              "dieetit": "",
-              "hinta": "14,00 €",
-              "lisuke": false,
-              "lisukkeet": [
-                {
-                  "nimi": "tonnikala, kananmuna, tilli, kurkku, tomaatti, raikas salaatti, neitsyt oliiviöljy-sitruuna vinaigrette",
-                  "dieetit": ""
-                }
-              ]
-            },
-            {
-              "nimi": "Pizza di pollo e pomodoro secco",
-              "dieetit": "",
-              "hinta": "14,00 €",
-              "lisuke": false,
-              "lisukkeet": [
-                {
-                  "nimi": "tomaatti kastike, broileri, aurinkokuivattu tomaatti, pesto, mozzarella",
+                  "nimi": "salaatti, lämminsavulohi, tomaatti, kurkku, rukola, sitruuna",
                   "dieetit": ""
                 }
               ]
@@ -1937,107 +1860,54 @@
               ]
             },
             {
-              "nimi": "Scaloppa al limone",
+              "nimi": "Pizza americano",
+              "dieetit": "",
+              "hinta": "14,00 €",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "tomaattikastike, kinkku, aura, ananas",
+                  "dieetit": ""
+                }
+              ]
+            },
+            {
+              "nimi": "Scaloppa al funghi",
               "dieetit": "",
               "hinta": "17,50 €",
               "lisuke": false,
               "lisukkeet": [
                 {
-                  "nimi": "porsaan ulkofile, sitruunakastike, ranskalaiset ja lämpimät kasvikset",
+                  "nimi": "porsan ulkofile, herkkusieni, kerma, lohkaperunat",
                   "dieetit": ""
                 }
               ]
             }
           ]
         },
-        "2026-12-30": {
+        "2026-12-29": {
           "suljettu": false,
           "ruoat": [
             {
-              "nimi": "Pasta pollo e pesto",
-              "dieetit": "",
-              "hinta": "14,00 €",
-              "lisuke": false,
-              "lisukkeet": [
-                {
-                  "nimi": "kana, pesto-tomaattikastike, paprikaa, parmesan",
-                  "dieetit": ""
-                }
-              ]
-            },
-            {
-              "nimi": "Pasta alla norma",
-              "dieetit": "",
-              "hinta": "14,00 €",
-              "lisuke": false,
-              "lisukkeet": [
-                {
-                  "nimi": "munakoiso, basilika, ricotta juusto, tuore tomaatti",
-                  "dieetit": ""
-                }
-              ]
-            },
-            {
-              "nimi": "Insalata formaggio di capra",
-              "dieetit": "VL, G",
-              "hinta": "14,00 €",
-              "lisuke": false,
-              "lisukkeet": [
-                {
-                  "nimi": "vuohenjuusto, salaatti, tomaatti, kurkku, balsamico",
-                  "dieetit": ""
-                }
-              ]
-            },
-            {
-              "nimi": "Pizza roma",
-              "dieetit": "",
-              "hinta": "14,00 €",
-              "lisuke": false,
-              "lisukkeet": [
-                {
-                  "nimi": "palvikinkku, salami, pekoni, mozzarella",
-                  "dieetit": ""
-                }
-              ]
-            },
-            {
-              "nimi": "Pizza capriccosa",
-              "dieetit": "",
-              "hinta": "14,00 €",
-              "lisuke": false,
-              "lisukkeet": [
-                {
-                  "nimi": "tomaattikastike, mozzarellaraaste, palvikinkku, tuore herkkusieni, oliivi, artisokka",
-                  "dieetit": ""
-                }
-              ]
-            },
-            {
-              "nimi": "Scaloppine al pepenero",
+              "nimi": "Pasta al ragu",
               "dieetit": "VL",
-              "hinta": "17,50 €",
+              "hinta": "14,00 €",
               "lisuke": false,
               "lisukkeet": [
                 {
-                  "nimi": "porsaan ulkofile, kermainen pippurikastike, talon perunat ja lämpimät kasvikset",
+                  "nimi": "pasta, bolognese, tomaattikastike, parmesan",
                   "dieetit": ""
                 }
               ]
-            }
-          ]
-        },
-        "2026-12-31": {
-          "suljettu": false,
-          "ruoat": [
+            },
             {
-              "nimi": "Pasta all’amatriciana",
+              "nimi": "Spaghetti carbonara",
               "dieetit": "",
               "hinta": "14,00 €",
               "lisuke": false,
               "lisukkeet": [
                 {
-                  "nimi": "pekoni, punasipuli, tuore chili, tomaatti, valkosipuli, pecorino juusto",
+                  "nimi": "pekoni, kevyt kerma ja parmesanjuusto",
                   "dieetit": ""
                 }
               ]
@@ -2055,25 +1925,186 @@
               ]
             },
             {
-              "nimi": "Insalata di iparma",
+              "nimi": "Insalata dello chef",
               "dieetit": "",
               "hinta": "14,00 €",
               "lisuke": false,
               "lisukkeet": [
                 {
-                  "nimi": "grillattu vuohenjuusto, parmankinkku, rucola, tuore tomaatti, kurkku ja raikas salaatti",
+                  "nimi": "parmakinkku, vuohenjuusto, pesto, raikassalaatti, tomaatti, kurkku",
                   "dieetit": ""
                 }
               ]
             },
             {
-              "nimi": "Pizza bolognese",
+              "nimi": "Pizza diavola",
               "dieetit": "",
               "hinta": "14,00 €",
               "lisuke": false,
               "lisukkeet": [
                 {
-                  "nimi": "tomaattikastyike, mozzarellaraaste, naudan jauheliha bolognese",
+                  "nimi": "salami, chili, mozzarella, tomaattikastike",
+                  "dieetit": ""
+                }
+              ]
+            },
+            {
+              "nimi": "Pizza hawaii",
+              "dieetit": "",
+              "hinta": "14,00 €",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "broileri, ananas, aurajuusto",
+                  "dieetit": ""
+                }
+              ]
+            },
+            {
+              "nimi": "Filetto di maiale",
+              "dieetit": "",
+              "hinta": "17,50 €",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "grillattu porsaan filee, aurajuusto-pesto-kerma, pasta ja lämpimät vihannekset",
+                  "dieetit": ""
+                }
+              ]
+            }
+          ]
+        },
+        "2026-12-30": {
+          "suljettu": false,
+          "ruoat": [
+            {
+              "nimi": "Pasta all’amatriciana",
+              "dieetit": "",
+              "hinta": "14,00 €",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "pekoni, punasipuli, tuore chili, tomaatti, valkosipuli, pecorino juusto",
+                  "dieetit": ""
+                }
+              ]
+            },
+            {
+              "nimi": "Pasta alla norma",
+              "dieetit": "",
+              "hinta": "14,00 €",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "munakoiso, basilika, ricotta juusto, tuore tomaatti",
+                  "dieetit": ""
+                }
+              ]
+            },
+            {
+              "nimi": "Risotto asparagi (vegeterian)",
+              "dieetit": "",
+              "hinta": "14,00 €",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "maukas kevytkermainen parsarisotto",
+                  "dieetit": ""
+                }
+              ]
+            },
+            {
+              "nimi": "Insalata tonnara",
+              "dieetit": "",
+              "hinta": "14,00 €",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "tonnikala, kananmuna, tilli, kurkku, tomaatti, raikas salaatti, neitsyt oliiviöljy-sitruuna vinaigrette",
+                  "dieetit": ""
+                }
+              ]
+            },
+            {
+              "nimi": "Pizza capriccosa",
+              "dieetit": "",
+              "hinta": "14,00 €",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "tomaattikastike, mozzarellaraaste, palvikinkku, tuore herkkusieni, oliivi, artisokka",
+                  "dieetit": ""
+                }
+              ]
+            },
+            {
+              "nimi": "Pizza roma",
+              "dieetit": "",
+              "hinta": "14,00 €",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "palvikinkku, salami, pekoni, mozzarella",
+                  "dieetit": ""
+                }
+              ]
+            },
+            {
+              "nimi": "Pollo al gorgonzola",
+              "dieetit": "",
+              "hinta": "17,50 €",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "grillattu broileri, gorgonzolakastike, ranskalaiset ja lämpimät vihannekset",
+                  "dieetit": ""
+                }
+              ]
+            }
+          ]
+        },
+        "2026-12-31": {
+          "suljettu": false,
+          "ruoat": [
+            {
+              "nimi": "Spaghetti frutti di mare",
+              "dieetit": "L",
+              "hinta": "14,00 €",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "spaghetti, sinisimpukka, katkarapu, äyriäiset, tomaattikastike",
+                  "dieetit": ""
+                }
+              ]
+            },
+            {
+              "nimi": "Canneloni alla carne",
+              "dieetit": "",
+              "hinta": "14,00 €",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Gnocchi primavera",
+              "dieetit": "",
+              "hinta": "14,00 €",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "peruna pasta, pähkinät, gorgonzola, kermakastike",
+                  "dieetit": ""
+                }
+              ]
+            },
+            {
+              "nimi": "Insalata del greco",
+              "dieetit": "",
+              "hinta": "14,00 €",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "raikas salaatti, oliivi, fetajuusto, punasipuli, tomaatti, kurkku, tzatziki",
                   "dieetit": ""
                 }
               ]
@@ -2091,13 +2122,25 @@
               ]
             },
             {
-              "nimi": "Pollo al gorgonzola",
+              "nimi": "Pizza al limone",
+              "dieetit": "",
+              "hinta": "14,00 €",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "tomaattikastike, mozzarellaraaste, tonnikala, kapris, punasipuli, fior di latte mozzarella, sitruunankuoriraaste",
+                  "dieetit": ""
+                }
+              ]
+            },
+            {
+              "nimi": "Pollo al limone con riso allo zafferano",
               "dieetit": "",
               "hinta": "17,50 €",
               "lisuke": false,
               "lisukkeet": [
                 {
-                  "nimi": "grillattu broileri, gorgonzolakastike, ranskalaiset ja lämpimät vihannekset",
+                  "nimi": "sitruunabroileri, sahramiriisi ja vihreät pavut",
                   "dieetit": ""
                 }
               ]
