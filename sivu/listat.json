@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2026-12-27T19:43:17Z",
+  "paivitetty": "2026-12-27T23:50:00Z",
   "ravintolat": [
     {
       "id": "dylan-bole",
@@ -1231,103 +1231,189 @@
       "viikkolista": false,
       "virhe": false,
       "paivat": {
-        "2026-12-21": {
+        "2026-12-28": {
           "suljettu": false,
           "ruoat": [
             {
-              "nimi": "Bataattisosekeittoa",
+              "nimi": "Fenkoli-kukkakaalikeittoa",
               "dieetit": "VE, G",
               "hinta": "",
               "lisuke": false,
               "lisukkeet": []
             },
             {
-              "nimi": "Italialaisia lihapullia tomaatti-basilikakastikkeessa",
-              "dieetit": "M",
+              "nimi": "Rapeita kanaleikkeitä",
+              "dieetit": "M, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "Ranch-kastiketta",
+                  "dieetit": "L, G"
+                }
+              ]
+            },
+            {
+              "nimi": "Kermaista lohikeittoa",
+              "dieetit": "L, G",
               "hinta": "",
               "lisuke": false,
               "lisukkeet": []
             },
             {
-              "nimi": "Silakkapihvejä",
+              "nimi": "Sienirisottoa",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Riisiä",
+              "dieetit": "VE, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Hedelmärahkaa",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            }
+          ]
+        },
+        "2026-12-29": {
+          "suljettu": false,
+          "ruoat": [
+            {
+              "nimi": "Smetanalla maustettua punajuurikeittoa",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Ratamestarin Lindströminpihvejä paistinkastikkeessa",
+              "dieetit": "M, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Tonnikalapastaa",
               "dieetit": "L",
               "hinta": "",
               "lisuke": false,
               "lisukkeet": []
             },
             {
-              "nimi": "Massaman kukkakaalia",
-              "dieetit": "VE, G",
+              "nimi": "Punajuuri-vuohenjuustopihvejä",
+              "dieetit": "L",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "Tzatzikia",
+                  "dieetit": "L, G"
+                }
+              ]
+            },
+            {
+              "nimi": "Perunamuusia",
+              "dieetit": "L, G",
               "hinta": "",
               "lisuke": false,
               "lisukkeet": []
             },
             {
-              "nimi": "Juures-perunamuusia",
+              "nimi": "Marjakiisseliä",
+              "dieetit": "VE, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "Kermavaahtroa",
+                  "dieetit": "L, G"
+                }
+              ]
+            }
+          ]
+        },
+        "2026-12-30": {
+          "suljettu": false,
+          "ruoat": [
+            {
+              "nimi": "Juusto-paprikakeittoa",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Burgundinpataa",
+              "dieetit": "M, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Igorin kanaa",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Ratamestarin kasvispihvejä",
+              "dieetit": "M, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "Yrtti-jugurttia",
+                  "dieetit": "L, G"
+                }
+              ]
+            },
+            {
+              "nimi": "Valkosipuliperunoita",
               "dieetit": "L, G",
               "hinta": "",
               "lisuke": false,
               "lisukkeet": [
                 {
-                  "nimi": "Riisiä",
+                  "nimi": "Basmatiriisiä",
                   "dieetit": "VE, G"
                 }
               ]
             },
             {
-              "nimi": "Marjarahkaa",
-              "dieetit": "L, G",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            }
-          ]
-        },
-        "2026-12-22": {
-          "suljettu": false,
-          "ruoat": [
-            {
-              "nimi": "Pinaattikeittoa",
-              "dieetit": "L, G",
+              "nimi": "Marjapiirakkaa",
+              "dieetit": "L",
               "hinta": "",
               "lisuke": false,
               "lisukkeet": [
                 {
-                  "nimi": "Kananmunia",
-                  "dieetit": "M, G"
+                  "nimi": "Vaniljakastiketta",
+                  "dieetit": "L, G"
                 }
               ]
-            },
+            }
+          ]
+        },
+        "2026-12-31": {
+          "suljettu": false,
+          "ruoat": [
             {
-              "nimi": "Pannupihvejä pippurikastikkeessa",
-              "dieetit": "L, G",
+              "nimi": "Ratamestari on suljettu 31.12-3.1",
+              "dieetit": "",
               "hinta": "",
               "lisuke": false,
               "lisukkeet": []
             },
             {
-              "nimi": "Mantelikalaa",
-              "dieetit": "L",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Tomaatti-basilikatäytteisiä fagottiineja tuorejuustokastikkeessa",
-              "dieetit": "L",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Keitettyjä perunoita",
-              "dieetit": "VE, G",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Kahvileipä lajitelma",
+              "nimi": "Ihanaa uutta-vuotta 2027 kaikille!",
               "dieetit": "",
               "hinta": "",
               "lisuke": false,
@@ -1335,77 +1421,18 @@
             }
           ]
         },
-        "2026-12-23": {
+        "2027-01-01": {
           "suljettu": false,
           "ruoat": [
             {
-              "nimi": "Ratamestari on suljettu 23.-27.12",
+              "nimi": "Ratamestari on suljettu 31.12-3.1",
               "dieetit": "",
               "hinta": "",
               "lisuke": false,
               "lisukkeet": []
             },
             {
-              "nimi": "Rauhallista Joulua kaikille!!",
-              "dieetit": "",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Isolla: Sydämellä Ravintolan väki",
-              "dieetit": "",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            }
-          ]
-        },
-        "2026-12-24": {
-          "suljettu": false,
-          "ruoat": [
-            {
-              "nimi": "Ratamestari on suljettu 23.-27.12",
-              "dieetit": "",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Rauhallista Joulua kaikille!!",
-              "dieetit": "",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Isolla: Sydämellä Ravintolan väki",
-              "dieetit": "",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            }
-          ]
-        },
-        "2026-12-25": {
-          "suljettu": false,
-          "ruoat": [
-            {
-              "nimi": "Ratamestari on suljettu 23.-27.12",
-              "dieetit": "",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Rauhallista Joulua kaikille!!",
-              "dieetit": "",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Isolla: Sydämellä Ravintolan väki",
+              "nimi": "Ihanaa uutta-vuotta 2027 kaikille!",
               "dieetit": "",
               "hinta": "",
               "lisuke": false,
@@ -2388,7 +2415,62 @@
       "aikaPe": "",
       "viikkolista": false,
       "virhe": false,
-      "paivat": {}
+      "paivat": {
+        "2027-01-04": {
+          "suljettu": false,
+          "ruoat": [
+            {
+              "nimi": "Tomaatti-tuorejuustokeittoa",
+              "dieetit": "G, L, Mu",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Sipulipihvejä",
+              "dieetit": "G, M",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "Kermakastiketta",
+                  "dieetit": "G"
+                },
+                {
+                  "nimi": "Persiljaperunoita",
+                  "dieetit": "G, M, Mu, VEG"
+                }
+              ]
+            },
+            {
+              "nimi": "Härkispaellaa",
+              "dieetit": "G, M, Mu, VEG",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "Aiolia",
+                  "dieetit": "G, M, Mu, VEG"
+                }
+              ]
+            },
+            {
+              "nimi": "Paahdettua porkkanaa, kukkakaalia ja hernettä",
+              "dieetit": "G, M, Mu, VEG",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Persikkarahkaa",
+              "dieetit": "G, L, Mu",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            }
+          ]
+        }
+      }
     },
     {
       "id": "akseli",
