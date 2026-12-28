@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2026-12-28T06:23:54Z",
+  "paivitetty": "2026-12-28T17:48:59Z",
   "ravintolat": [
     {
       "id": "dylan-bole",
@@ -846,7 +846,201 @@
       "aikaPe": "",
       "viikkolista": false,
       "virhe": false,
-      "paivat": {}
+      "paivat": {
+        "2026-12-28": {
+          "suljettu": false,
+          "ruoat": [
+            {
+              "nimi": "Paahdettuja kasviksia",
+              "dieetit": "G, M, Mu, VEG",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "Kasvis-jalapenonuggetteja",
+                  "dieetit": "G, M, Mu, VEG"
+                },
+                {
+                  "nimi": "Täysjyväriisiä",
+                  "dieetit": "G, M, Mu, VEG"
+                }
+              ]
+            },
+            {
+              "nimi": "Rapeaa kalaleikettä",
+              "dieetit": "",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "Tilli-kermaviilikastiketta",
+                  "dieetit": "G, L, Mu"
+                },
+                {
+                  "nimi": "Keitettyjä perunoita",
+                  "dieetit": "G, M, Mu, VEG"
+                },
+                {
+                  "nimi": "Paahdettuja kasviksia",
+                  "dieetit": "G, M, Mu, VEG"
+                }
+              ]
+            }
+          ]
+        },
+        "2026-12-29": {
+          "suljettu": false,
+          "ruoat": [
+            {
+              "nimi": "Tofu-teriyakikastiketta",
+              "dieetit": "G, M, Mu, VEG",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "Basmatiriisiä",
+                  "dieetit": "G, M, Mu, VEG"
+                },
+                {
+                  "nimi": "Inkiväärillä maustettua paahdettua kiinankaalia ja porkkanaa",
+                  "dieetit": "G, M, Mu, VEG"
+                }
+              ]
+            },
+            {
+              "nimi": "Broiler-teriyakikastiketta",
+              "dieetit": "G, M, Mu",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "Basmatiriisiä",
+                  "dieetit": "G, M, Mu, VEG"
+                },
+                {
+                  "nimi": "Inkiväärillä maustettua paahdettua kiinankaalia ja porkkanaa",
+                  "dieetit": "G, M, Mu, VEG"
+                }
+              ]
+            }
+          ]
+        },
+        "2026-12-30": {
+          "suljettu": false,
+          "ruoat": [
+            {
+              "nimi": "Tomaattinen linssi-kasvispata",
+              "dieetit": "G, M, Mu, VEG",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "Täysjyväriisiä",
+                  "dieetit": "G, M, Mu, VEG"
+                },
+                {
+                  "nimi": "Juures-papulisäkettä",
+                  "dieetit": "G, M, Mu, VEG"
+                }
+              ]
+            },
+            {
+              "nimi": "Jauhelihalasagnettea",
+              "dieetit": "L, Mu",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "Juures-papulisäkettä",
+                  "dieetit": "G, M, Mu, VEG"
+                }
+              ]
+            }
+          ]
+        },
+        "2026-12-31": {
+          "suljettu": false,
+          "ruoat": [
+            {
+              "nimi": "Luomu tofua sweet & sour kastikkeessa",
+              "dieetit": "G, M, Mu, VEG",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "Basmatiriisiä",
+                  "dieetit": "G, M, Mu, VEG"
+                },
+                {
+                  "nimi": "Paahdettuja kasviksia",
+                  "dieetit": "G, M, Mu, VEG"
+                }
+              ]
+            },
+            {
+              "nimi": "Broilernugget",
+              "dieetit": "M, Mu",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "Paahdettuja valkosipuliperunoita",
+                  "dieetit": "G, M, Mu, VEG"
+                },
+                {
+                  "nimi": "Paahdettuja kasviksia",
+                  "dieetit": "G, M, Mu, VEG"
+                },
+                {
+                  "nimi": "Valkosipulikermaviili",
+                  "dieetit": "G, L, Mu"
+                }
+              ]
+            }
+          ]
+        },
+        "2027-01-04": {
+          "suljettu": false,
+          "ruoat": [
+            {
+              "nimi": "Marokkolaisia kasvispihvejä",
+              "dieetit": "G, M, Mu, VEG",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "Sitruuna-kaurajogurttikastike",
+                  "dieetit": "G, M, Mu, VEG"
+                },
+                {
+                  "nimi": "Paahdettuja kasviksia",
+                  "dieetit": "G, M, Mu, VEG"
+                },
+                {
+                  "nimi": "Täysjyväriisiä",
+                  "dieetit": "G, M, Mu, VEG"
+                }
+              ]
+            },
+            {
+              "nimi": "Broilerpyörykät curry-ananaskastikkeessa",
+              "dieetit": "L, Mu",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "Paahdettuja kasviksia",
+                  "dieetit": "G, M, Mu, VEG"
+                },
+                {
+                  "nimi": "Paahdettuja jeeralla maustettuja perunoita",
+                  "dieetit": "G, M, Mu, VEG"
+                }
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "iso-paja",
