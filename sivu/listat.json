@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2026-12-29T17:58:10Z",
+  "paivitetty": "2026-12-29T23:33:29Z",
   "ravintolat": [
     {
       "id": "dylan-bole",
@@ -218,74 +218,6 @@
       "viikkolista": true,
       "virhe": false,
       "paivat": {
-        "2026-12-29": {
-          "suljettu": false,
-          "ruoat": [
-            {
-              "nimi": "Basmatiriisi",
-              "dieetit": "L, G, VEGAN",
-              "hinta": "",
-              "lisuke": true,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Grilled garlic unniperuna",
-              "dieetit": "L, G, VEGAN",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Bhindi masala 🌶️",
-              "dieetit": "L, G, VEGAN",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Chicken handi",
-              "dieetit": "L, G",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Chicken tikka 🌶️",
-              "dieetit": "L, G",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Butter pork",
-              "dieetit": "L, G",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Malai kofta",
-              "dieetit": "G",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Kanamuna riisi",
-              "dieetit": "L, G",
-              "hinta": "",
-              "lisuke": true,
-              "lisukkeet": []
-            },
-            {
-              "nimi": "Jäätelo",
-              "dieetit": "",
-              "hinta": "",
-              "lisuke": true,
-              "lisukkeet": []
-            }
-          ]
-        },
         "2026-12-30": {
           "suljettu": false,
           "ruoat": [
@@ -551,6 +483,74 @@
             },
             {
               "nimi": "Kakku",
+              "dieetit": "",
+              "hinta": "",
+              "lisuke": true,
+              "lisukkeet": []
+            }
+          ]
+        },
+        "2027-01-05": {
+          "suljettu": false,
+          "ruoat": [
+            {
+              "nimi": "Basmatiriisi",
+              "dieetit": "L, G, VEGAN",
+              "hinta": "",
+              "lisuke": true,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Grilled garlic unniperuna",
+              "dieetit": "L, G, VEGAN",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Bhindi masala 🌶️",
+              "dieetit": "L, G, VEGAN",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Chicken handi",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Chicken tikka 🌶️",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Butter pork",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Malai kofta",
+              "dieetit": "G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Kanamuna riisi",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": true,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Jäätelo",
               "dieetit": "",
               "hinta": "",
               "lisuke": true,
@@ -847,43 +847,6 @@
       "viikkolista": false,
       "virhe": false,
       "paivat": {
-        "2026-12-29": {
-          "suljettu": false,
-          "ruoat": [
-            {
-              "nimi": "Tofu-teriyakikastiketta",
-              "dieetit": "G, M, Mu, VEG",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": [
-                {
-                  "nimi": "Basmatiriisiä",
-                  "dieetit": "G, M, Mu, VEG"
-                },
-                {
-                  "nimi": "Inkiväärillä maustettua paahdettua kiinankaalia ja porkkanaa",
-                  "dieetit": "G, M, Mu, VEG"
-                }
-              ]
-            },
-            {
-              "nimi": "Broiler-teriyakikastiketta",
-              "dieetit": "G, M, Mu",
-              "hinta": "",
-              "lisuke": false,
-              "lisukkeet": [
-                {
-                  "nimi": "Basmatiriisiä",
-                  "dieetit": "G, M, Mu, VEG"
-                },
-                {
-                  "nimi": "Inkiväärillä maustettua paahdettua kiinankaalia ja porkkanaa",
-                  "dieetit": "G, M, Mu, VEG"
-                }
-              ]
-            }
-          ]
-        },
         "2026-12-30": {
           "suljettu": false,
           "ruoat": [
@@ -2306,13 +2269,13 @@
               ]
             },
             {
-              "nimi": "Pasta alla norma",
+              "nimi": "Pasta al tonno",
               "dieetit": "",
               "hinta": "14,00 €",
               "lisuke": false,
               "lisukkeet": [
                 {
-                  "nimi": "munakoiso, basilika, ricotta juusto, tuore tomaatti",
+                  "nimi": "penne pasta, tonnikala, kerma, herneitä, parmesaani, sitruunaraaste, tilli",
                   "dieetit": ""
                 }
               ]
@@ -2330,13 +2293,13 @@
               ]
             },
             {
-              "nimi": "Insalata tonnara",
+              "nimi": "Insalata di pollo",
               "dieetit": "",
               "hinta": "14,00 €",
               "lisuke": false,
               "lisukkeet": [
                 {
-                  "nimi": "tonnikala, kananmuna, tilli, kurkku, tomaatti, raikas salaatti, neitsyt oliiviöljy-sitruuna vinaigrette",
+                  "nimi": "raikas salaatti, kana, kurkku, tomaatti marinoitu punasipuli balsamico",
                   "dieetit": ""
                 }
               ]
@@ -2354,13 +2317,13 @@
               ]
             },
             {
-              "nimi": "Pizza roma",
+              "nimi": "Pizza pavarotti",
               "dieetit": "",
               "hinta": "14,00 €",
               "lisuke": false,
               "lisukkeet": [
                 {
-                  "nimi": "palvikinkku, salami, pekoni, mozzarella",
+                  "nimi": "salami, punasipuli, jauheliha, parmankinkku",
                   "dieetit": ""
                 }
               ]
@@ -2395,11 +2358,16 @@
               ]
             },
             {
-              "nimi": "Canneloni alla carne",
+              "nimi": "Canneloni con carne",
               "dieetit": "",
               "hinta": "14,00 €",
               "lisuke": false,
-              "lisukkeet": []
+              "lisukkeet": [
+                {
+                  "nimi": "Uunisaa gratinoidut cannellonit, täyteenä jauhelihaa ja mortadellaa, tomaattikastikeessa ja mozarellalla viimeisteltynä",
+                  "dieetit": ""
+                }
+              ]
             },
             {
               "nimi": "Gnocchi primavera",
