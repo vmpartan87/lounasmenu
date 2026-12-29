@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2026-12-29T09:29:59Z",
+  "paivitetty": "2026-12-29T17:58:10Z",
   "ravintolat": [
     {
       "id": "dylan-bole",
@@ -3139,8 +3139,268 @@
       "aika": "10.30-14.00",
       "aikaPe": "",
       "viikkolista": false,
-      "virhe": true,
-      "paivat": {}
+      "virhe": false,
+      "paivat": {
+        "2027-01-04": {
+          "suljettu": false,
+          "ruoat": [
+            {
+              "nimi": "Samettinen rakuuna-porkkanakeitto",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Paistettua uunilohta sitruuna-hollandaisekastikkeella",
+              "dieetit": "VL, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "Paahdetut kevätsipuliperunat",
+                  "dieetit": "VE, G"
+                }
+              ]
+            },
+            {
+              "nimi": "Meheviä karamellisoituja porsaan ulkofile-noisetteja hunaja-valkosipuli -glaseerauksella",
+              "dieetit": "M, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Kermainen Brie-juustopasta kirsikkatomaateilla ja basilikalla",
+              "dieetit": "VL",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Grillattuja tuoreita kasviksia ja Härkistä sweet chili -glaseerauksella",
+              "dieetit": "VE, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Macchiato-tuulihatut",
+              "dieetit": "L",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            }
+          ]
+        },
+        "2027-01-05": {
+          "suljettu": false,
+          "ruoat": [
+            {
+              "nimi": "Tom yam -tofukeitto",
+              "dieetit": "VE, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Paahdettua kanan sisäfilettä kermaisessa brie-juustokastikkeessa",
+              "dieetit": "VL, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "Uunilohkoperunat",
+                  "dieetit": "VE, G"
+                }
+              ]
+            },
+            {
+              "nimi": "Factoryn pannupihvit karamellisoidulla sipulilla ja tummalla pippurikastikkeella",
+              "dieetit": "M, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Talon pinaattiohukaiset",
+              "dieetit": "L",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "Puolukkahillo",
+                  "dieetit": "VE, G"
+                }
+              ]
+            },
+            {
+              "nimi": "Tuoreita grillattuja kasviksia Oumph! -suikaleilla, mung-idulla ja seesamiöljyllä",
+              "dieetit": "VE, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Herkullinen jäätelöbaari",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            }
+          ]
+        },
+        "2027-01-06": {
+          "suljettu": false,
+          "ruoat": [
+            {
+              "nimi": "Hyvää Loppiaista! Ravintola on tänään kiinni.",
+              "dieetit": "",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            }
+          ]
+        },
+        "2027-01-07": {
+          "suljettu": false,
+          "ruoat": [
+            {
+              "nimi": "Hernekeitto savupotkalla",
+              "dieetit": "M, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "Vegaaninen hernekeitto",
+                  "dieetit": "VE, G"
+                }
+              ]
+            },
+            {
+              "nimi": "Yön yli haudutettua naudanpaistia metsäsieni-punaviinikastikkeella",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "Yrttiperunat",
+                  "dieetit": "VE, G"
+                }
+              ]
+            },
+            {
+              "nimi": "Chili-BBQ -glaseeratut kanan paistileikkeet",
+              "dieetit": "M, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "Raikas coleslaw-salaatti",
+                  "dieetit": "VE, G"
+                }
+              ]
+            },
+            {
+              "nimi": "Kinkku-ananas-sinihomejuustopizza tuoreella rucolalla",
+              "dieetit": "VL",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Paahdettua parsakaalia, tofua ja kasvis-falafeleja yrtti-glaseerauksella",
+              "dieetit": "VE, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Factoryn letut",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "Gluteenittomat vegaaniset letut",
+                  "dieetit": "VE, G"
+                },
+                {
+                  "nimi": "Mansikkahillo",
+                  "dieetit": "VE, G"
+                }
+              ]
+            },
+            {
+              "nimi": "Vaniljavaahto",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "Jäätelö",
+                  "dieetit": "L, G"
+                }
+              ]
+            }
+          ]
+        },
+        "2027-01-08": {
+          "suljettu": false,
+          "ruoat": [
+            {
+              "nimi": "Kermainen lohikeitto",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Mehevät Factoryn lihapullat kermaisessa Dijon-sinappikastikkeessa",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "Perunamuusi",
+                  "dieetit": "L, G"
+                }
+              ]
+            },
+            {
+              "nimi": "Jogurttimarinoitu broilerinfileetä Tikka Masala -kastikkeessa",
+              "dieetit": "L, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "Basmatiriisi",
+                  "dieetit": "VE, G"
+                }
+              ]
+            },
+            {
+              "nimi": "Värikäs kasvispaistos ja timjamimarinoitua tofua basilikapestokuorrutuksella",
+              "dieetit": "VE, G",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": []
+            },
+            {
+              "nimi": "Omena-puolukka-kaurapaistos",
+              "dieetit": "L",
+              "hinta": "",
+              "lisuke": false,
+              "lisukkeet": [
+                {
+                  "nimi": "Vaniljakastike",
+                  "dieetit": "L, G"
+                }
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "paattari",
