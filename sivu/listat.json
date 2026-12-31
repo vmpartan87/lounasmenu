@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2026-12-31T02:39:14Z",
+  "paivitetty": "2026-12-31T10:46:56Z",
   "ravintolat": [
     {
       "id": "dylan-bole",
@@ -873,16 +873,16 @@
               "lisuke": false,
               "lisukkeet": [
                 {
+                  "nimi": "Valkosipuli dippi",
+                  "dieetit": "L, G"
+                },
+                {
                   "nimi": "Paahdettuja valkosipuliperunoita",
                   "dieetit": "G, M, Mu, VEG"
                 },
                 {
                   "nimi": "Paahdettuja kasviksia",
                   "dieetit": "G, M, Mu, VEG"
-                },
-                {
-                  "nimi": "Valkosipulikermaviili",
-                  "dieetit": "G, L, Mu"
                 }
               ]
             }
@@ -2410,13 +2410,13 @@
               ]
             },
             {
-              "nimi": "Pizza al limone",
+              "nimi": "Pizza diavola",
               "dieetit": "",
               "hinta": "14,00 €",
               "lisuke": false,
               "lisukkeet": [
                 {
-                  "nimi": "tomaattikastike, mozzarellaraaste, tonnikala, kapris, punasipuli, fior di latte mozzarella, sitruunankuoriraaste",
+                  "nimi": "salami, chili, mozzarella, tomaattikastike",
                   "dieetit": ""
                 }
               ]
@@ -3163,7 +3163,7 @@
       "nimi": "Factory Pasila",
       "sivu": "https://ravintolafactory.com/lounasravintolat/ravintolat/factory-pasila/",
       "osoite": "Esterinportti 2, 00240 Helsinki",
-      "hinta": "13,70",
+      "hinta": "14,10",
       "aika": "10.30-14.00",
       "aikaPe": "",
       "viikkolista": false,
