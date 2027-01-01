@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2027-01-01T08:13:33Z",
+  "paivitetty": "2027-01-01T16:40:51Z",
   "ravintolat": [
     {
       "id": "dylan-bole",
@@ -565,7 +565,7 @@
       "nimi": "The Schnitzel",
       "sivu": "https://www.schnitzel.fi/lounas",
       "osoite": "Firdonkatu 2, 00520 Helsinki",
-      "hinta": "14,00",
+      "hinta": "14,40",
       "aika": "10.30-14.00",
       "aikaPe": "",
       "viikkolista": false,
@@ -1414,11 +1414,11 @@
       "nimi": "Antell Akavatalo",
       "sivu": "https://antell.fi/lounas/helsinki/akavatalo/#lounas",
       "osoite": "Rautatieläisenkatu 6, 00520 Helsinki",
-      "hinta": "13,90",
+      "hinta": "",
       "aika": "11.00-13.00",
       "aikaPe": "",
       "viikkolista": false,
-      "virhe": false,
+      "virhe": true,
       "paivat": {
         "2028-01-03": {
           "suljettu": false,
